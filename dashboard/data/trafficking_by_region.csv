@@ -1,0 +1,666 @@
+ine_code,region,region_es,year,purpose,victims,used_in_index
+01,Andalucía,Andalucía,2021,Sex trafficking,27,1
+01,Andalucía,Andalucía,2022,Sex trafficking,26,1
+01,Andalucía,Andalucía,2023,Sex trafficking,89,1
+01,Andalucía,Andalucía,2024,Sex trafficking,31,1
+01,Andalucía,Andalucía,2025,Sex trafficking,69,1
+02,Aragón,Aragón,2021,Sex trafficking,3,1
+02,Aragón,Aragón,2022,Sex trafficking,7,1
+02,Aragón,Aragón,2023,Sex trafficking,1,1
+02,Aragón,Aragón,2024,Sex trafficking,7,1
+02,Aragón,Aragón,2025,Sex trafficking,5,1
+03,Asturias,Principado de Asturias,2021,Sex trafficking,12,1
+03,Asturias,Principado de Asturias,2022,Sex trafficking,0,1
+03,Asturias,Principado de Asturias,2023,Sex trafficking,3,1
+03,Asturias,Principado de Asturias,2024,Sex trafficking,0,1
+03,Asturias,Principado de Asturias,2025,Sex trafficking,4,1
+04,Illes Balears,Illes Balears,2021,Sex trafficking,12,1
+04,Illes Balears,Illes Balears,2022,Sex trafficking,1,1
+04,Illes Balears,Illes Balears,2023,Sex trafficking,3,1
+04,Illes Balears,Illes Balears,2024,Sex trafficking,5,1
+04,Illes Balears,Illes Balears,2025,Sex trafficking,18,1
+05,Canarias,Canarias,2021,Sex trafficking,4,1
+05,Canarias,Canarias,2022,Sex trafficking,2,1
+05,Canarias,Canarias,2023,Sex trafficking,13,1
+05,Canarias,Canarias,2024,Sex trafficking,43,1
+05,Canarias,Canarias,2025,Sex trafficking,53,1
+06,Cantabria,Cantabria,2021,Sex trafficking,2,1
+06,Cantabria,Cantabria,2022,Sex trafficking,3,1
+06,Cantabria,Cantabria,2023,Sex trafficking,0,1
+06,Cantabria,Cantabria,2024,Sex trafficking,0,1
+06,Cantabria,Cantabria,2025,Sex trafficking,1,1
+07,Castilla y León,Castilla y León,2021,Sex trafficking,17,1
+07,Castilla y León,Castilla y León,2022,Sex trafficking,9,1
+07,Castilla y León,Castilla y León,2023,Sex trafficking,25,1
+07,Castilla y León,Castilla y León,2024,Sex trafficking,10,1
+07,Castilla y León,Castilla y León,2025,Sex trafficking,19,1
+08,Castilla-La Mancha,Castilla-La Mancha,2021,Sex trafficking,4,1
+08,Castilla-La Mancha,Castilla-La Mancha,2022,Sex trafficking,3,1
+08,Castilla-La Mancha,Castilla-La Mancha,2023,Sex trafficking,6,1
+08,Castilla-La Mancha,Castilla-La Mancha,2024,Sex trafficking,10,1
+08,Castilla-La Mancha,Castilla-La Mancha,2025,Sex trafficking,8,1
+09,Cataluña,Cataluña,2021,Sex trafficking,15,1
+09,Cataluña,Cataluña,2022,Sex trafficking,10,1
+09,Cataluña,Cataluña,2023,Sex trafficking,21,1
+09,Cataluña,Cataluña,2024,Sex trafficking,22,1
+09,Cataluña,Cataluña,2025,Sex trafficking,15,1
+10,Comunitat Valenciana,Comunitat Valenciana,2021,Sex trafficking,8,1
+10,Comunitat Valenciana,Comunitat Valenciana,2022,Sex trafficking,20,1
+10,Comunitat Valenciana,Comunitat Valenciana,2023,Sex trafficking,47,1
+10,Comunitat Valenciana,Comunitat Valenciana,2024,Sex trafficking,46,1
+10,Comunitat Valenciana,Comunitat Valenciana,2025,Sex trafficking,86,1
+11,Extremadura,Extremadura,2021,Sex trafficking,0,1
+11,Extremadura,Extremadura,2022,Sex trafficking,0,1
+11,Extremadura,Extremadura,2023,Sex trafficking,0,1
+11,Extremadura,Extremadura,2024,Sex trafficking,8,1
+11,Extremadura,Extremadura,2025,Sex trafficking,7,1
+12,Galicia,Galicia,2021,Sex trafficking,3,1
+12,Galicia,Galicia,2022,Sex trafficking,9,1
+12,Galicia,Galicia,2023,Sex trafficking,19,1
+12,Galicia,Galicia,2024,Sex trafficking,2,1
+12,Galicia,Galicia,2025,Sex trafficking,9,1
+13,Madrid,Comunidad de Madrid,2021,Sex trafficking,12,1
+13,Madrid,Comunidad de Madrid,2022,Sex trafficking,22,1
+13,Madrid,Comunidad de Madrid,2023,Sex trafficking,29,1
+13,Madrid,Comunidad de Madrid,2024,Sex trafficking,40,1
+13,Madrid,Comunidad de Madrid,2025,Sex trafficking,46,1
+14,Murcia,Región de Murcia,2021,Sex trafficking,15,1
+14,Murcia,Región de Murcia,2022,Sex trafficking,18,1
+14,Murcia,Región de Murcia,2023,Sex trafficking,22,1
+14,Murcia,Región de Murcia,2024,Sex trafficking,21,1
+14,Murcia,Región de Murcia,2025,Sex trafficking,22,1
+15,Navarra,Comunidad Foral de Navarra,2021,Sex trafficking,2,1
+15,Navarra,Comunidad Foral de Navarra,2022,Sex trafficking,0,1
+15,Navarra,Comunidad Foral de Navarra,2023,Sex trafficking,0,1
+15,Navarra,Comunidad Foral de Navarra,2024,Sex trafficking,0,1
+15,Navarra,Comunidad Foral de Navarra,2025,Sex trafficking,9,1
+16,País Vasco,País Vasco,2021,Sex trafficking,0,1
+16,País Vasco,País Vasco,2022,Sex trafficking,4,1
+16,País Vasco,País Vasco,2023,Sex trafficking,16,1
+16,País Vasco,País Vasco,2024,Sex trafficking,5,1
+16,País Vasco,País Vasco,2025,Sex trafficking,1,1
+17,La Rioja,La Rioja,2021,Sex trafficking,0,1
+17,La Rioja,La Rioja,2022,Sex trafficking,1,1
+17,La Rioja,La Rioja,2023,Sex trafficking,0,1
+17,La Rioja,La Rioja,2024,Sex trafficking,0,1
+17,La Rioja,La Rioja,2025,Sex trafficking,1,1
+18,Ceuta,Ceuta,2021,Sex trafficking,0,1
+18,Ceuta,Ceuta,2022,Sex trafficking,0,1
+18,Ceuta,Ceuta,2023,Sex trafficking,0,1
+18,Ceuta,Ceuta,2024,Sex trafficking,7,1
+18,Ceuta,Ceuta,2025,Sex trafficking,0,1
+19,Melilla,Melilla,2021,Sex trafficking,0,1
+19,Melilla,Melilla,2022,Sex trafficking,0,1
+19,Melilla,Melilla,2023,Sex trafficking,0,1
+19,Melilla,Melilla,2024,Sex trafficking,0,1
+19,Melilla,Melilla,2025,Sex trafficking,1,1
+01,Andalucía,Andalucía,2021,Sexual exploitation,226,1
+01,Andalucía,Andalucía,2022,Sexual exploitation,148,1
+01,Andalucía,Andalucía,2023,Sexual exploitation,123,1
+01,Andalucía,Andalucía,2024,Sexual exploitation,154,1
+01,Andalucía,Andalucía,2025,Sexual exploitation,85,1
+02,Aragón,Aragón,2021,Sexual exploitation,7,1
+02,Aragón,Aragón,2022,Sexual exploitation,1,1
+02,Aragón,Aragón,2023,Sexual exploitation,1,1
+02,Aragón,Aragón,2024,Sexual exploitation,2,1
+02,Aragón,Aragón,2025,Sexual exploitation,7,1
+03,Asturias,Principado de Asturias,2021,Sexual exploitation,7,1
+03,Asturias,Principado de Asturias,2022,Sexual exploitation,4,1
+03,Asturias,Principado de Asturias,2023,Sexual exploitation,8,1
+03,Asturias,Principado de Asturias,2024,Sexual exploitation,8,1
+03,Asturias,Principado de Asturias,2025,Sexual exploitation,0,1
+04,Illes Balears,Illes Balears,2021,Sexual exploitation,0,1
+04,Illes Balears,Illes Balears,2022,Sexual exploitation,2,1
+04,Illes Balears,Illes Balears,2023,Sexual exploitation,2,1
+04,Illes Balears,Illes Balears,2024,Sexual exploitation,0,1
+04,Illes Balears,Illes Balears,2025,Sexual exploitation,8,1
+05,Canarias,Canarias,2021,Sexual exploitation,0,1
+05,Canarias,Canarias,2022,Sexual exploitation,2,1
+05,Canarias,Canarias,2023,Sexual exploitation,8,1
+05,Canarias,Canarias,2024,Sexual exploitation,4,1
+05,Canarias,Canarias,2025,Sexual exploitation,8,1
+06,Cantabria,Cantabria,2021,Sexual exploitation,0,1
+06,Cantabria,Cantabria,2022,Sexual exploitation,2,1
+06,Cantabria,Cantabria,2023,Sexual exploitation,0,1
+06,Cantabria,Cantabria,2024,Sexual exploitation,3,1
+06,Cantabria,Cantabria,2025,Sexual exploitation,4,1
+07,Castilla y León,Castilla y León,2021,Sexual exploitation,34,1
+07,Castilla y León,Castilla y León,2022,Sexual exploitation,21,1
+07,Castilla y León,Castilla y León,2023,Sexual exploitation,5,1
+07,Castilla y León,Castilla y León,2024,Sexual exploitation,3,1
+07,Castilla y León,Castilla y León,2025,Sexual exploitation,3,1
+08,Castilla-La Mancha,Castilla-La Mancha,2021,Sexual exploitation,11,1
+08,Castilla-La Mancha,Castilla-La Mancha,2022,Sexual exploitation,4,1
+08,Castilla-La Mancha,Castilla-La Mancha,2023,Sexual exploitation,4,1
+08,Castilla-La Mancha,Castilla-La Mancha,2024,Sexual exploitation,20,1
+08,Castilla-La Mancha,Castilla-La Mancha,2025,Sexual exploitation,5,1
+09,Cataluña,Cataluña,2021,Sexual exploitation,53,1
+09,Cataluña,Cataluña,2022,Sexual exploitation,146,1
+09,Cataluña,Cataluña,2023,Sexual exploitation,88,1
+09,Cataluña,Cataluña,2024,Sexual exploitation,46,1
+09,Cataluña,Cataluña,2025,Sexual exploitation,39,1
+10,Comunitat Valenciana,Comunitat Valenciana,2021,Sexual exploitation,4,1
+10,Comunitat Valenciana,Comunitat Valenciana,2022,Sexual exploitation,53,1
+10,Comunitat Valenciana,Comunitat Valenciana,2023,Sexual exploitation,51,1
+10,Comunitat Valenciana,Comunitat Valenciana,2024,Sexual exploitation,83,1
+10,Comunitat Valenciana,Comunitat Valenciana,2025,Sexual exploitation,156,1
+11,Extremadura,Extremadura,2021,Sexual exploitation,0,1
+11,Extremadura,Extremadura,2022,Sexual exploitation,0,1
+11,Extremadura,Extremadura,2023,Sexual exploitation,1,1
+11,Extremadura,Extremadura,2024,Sexual exploitation,1,1
+11,Extremadura,Extremadura,2025,Sexual exploitation,1,1
+12,Galicia,Galicia,2021,Sexual exploitation,1,1
+12,Galicia,Galicia,2022,Sexual exploitation,2,1
+12,Galicia,Galicia,2023,Sexual exploitation,26,1
+12,Galicia,Galicia,2024,Sexual exploitation,8,1
+12,Galicia,Galicia,2025,Sexual exploitation,6,1
+13,Madrid,Comunidad de Madrid,2021,Sexual exploitation,7,1
+13,Madrid,Comunidad de Madrid,2022,Sexual exploitation,21,1
+13,Madrid,Comunidad de Madrid,2023,Sexual exploitation,17,1
+13,Madrid,Comunidad de Madrid,2024,Sexual exploitation,25,1
+13,Madrid,Comunidad de Madrid,2025,Sexual exploitation,29,1
+14,Murcia,Región de Murcia,2021,Sexual exploitation,1,1
+14,Murcia,Región de Murcia,2022,Sexual exploitation,28,1
+14,Murcia,Región de Murcia,2023,Sexual exploitation,37,1
+14,Murcia,Región de Murcia,2024,Sexual exploitation,10,1
+14,Murcia,Región de Murcia,2025,Sexual exploitation,38,1
+15,Navarra,Comunidad Foral de Navarra,2021,Sexual exploitation,0,1
+15,Navarra,Comunidad Foral de Navarra,2022,Sexual exploitation,0,1
+15,Navarra,Comunidad Foral de Navarra,2023,Sexual exploitation,0,1
+15,Navarra,Comunidad Foral de Navarra,2024,Sexual exploitation,1,1
+15,Navarra,Comunidad Foral de Navarra,2025,Sexual exploitation,2,1
+16,País Vasco,País Vasco,2021,Sexual exploitation,0,1
+16,País Vasco,País Vasco,2022,Sexual exploitation,0,1
+16,País Vasco,País Vasco,2023,Sexual exploitation,0,1
+16,País Vasco,País Vasco,2024,Sexual exploitation,5,1
+16,País Vasco,País Vasco,2025,Sexual exploitation,5,1
+17,La Rioja,La Rioja,2021,Sexual exploitation,1,1
+17,La Rioja,La Rioja,2022,Sexual exploitation,0,1
+17,La Rioja,La Rioja,2023,Sexual exploitation,0,1
+17,La Rioja,La Rioja,2024,Sexual exploitation,0,1
+17,La Rioja,La Rioja,2025,Sexual exploitation,2,1
+18,Ceuta,Ceuta,2021,Sexual exploitation,0,1
+18,Ceuta,Ceuta,2022,Sexual exploitation,0,1
+18,Ceuta,Ceuta,2023,Sexual exploitation,0,1
+18,Ceuta,Ceuta,2024,Sexual exploitation,3,1
+18,Ceuta,Ceuta,2025,Sexual exploitation,0,1
+19,Melilla,Melilla,2021,Sexual exploitation,3,1
+19,Melilla,Melilla,2022,Sexual exploitation,1,1
+19,Melilla,Melilla,2023,Sexual exploitation,0,1
+19,Melilla,Melilla,2024,Sexual exploitation,0,1
+19,Melilla,Melilla,2025,Sexual exploitation,0,1
+01,Andalucía,Andalucía,2021,Labour trafficking,28,0
+01,Andalucía,Andalucía,2022,Labour trafficking,17,0
+01,Andalucía,Andalucía,2023,Labour trafficking,40,0
+01,Andalucía,Andalucía,2024,Labour trafficking,6,0
+01,Andalucía,Andalucía,2025,Labour trafficking,41,0
+02,Aragón,Aragón,2021,Labour trafficking,5,0
+02,Aragón,Aragón,2022,Labour trafficking,0,0
+02,Aragón,Aragón,2023,Labour trafficking,4,0
+02,Aragón,Aragón,2024,Labour trafficking,41,0
+02,Aragón,Aragón,2025,Labour trafficking,43,0
+03,Asturias,Principado de Asturias,2021,Labour trafficking,0,0
+03,Asturias,Principado de Asturias,2022,Labour trafficking,0,0
+03,Asturias,Principado de Asturias,2023,Labour trafficking,0,0
+03,Asturias,Principado de Asturias,2024,Labour trafficking,8,0
+03,Asturias,Principado de Asturias,2025,Labour trafficking,1,0
+04,Illes Balears,Illes Balears,2021,Labour trafficking,0,0
+04,Illes Balears,Illes Balears,2022,Labour trafficking,0,0
+04,Illes Balears,Illes Balears,2023,Labour trafficking,0,0
+04,Illes Balears,Illes Balears,2024,Labour trafficking,10,0
+04,Illes Balears,Illes Balears,2025,Labour trafficking,12,0
+05,Canarias,Canarias,2021,Labour trafficking,1,0
+05,Canarias,Canarias,2022,Labour trafficking,0,0
+05,Canarias,Canarias,2023,Labour trafficking,0,0
+05,Canarias,Canarias,2024,Labour trafficking,6,0
+05,Canarias,Canarias,2025,Labour trafficking,0,0
+06,Cantabria,Cantabria,2021,Labour trafficking,0,0
+06,Cantabria,Cantabria,2022,Labour trafficking,0,0
+06,Cantabria,Cantabria,2023,Labour trafficking,0,0
+06,Cantabria,Cantabria,2024,Labour trafficking,0,0
+06,Cantabria,Cantabria,2025,Labour trafficking,0,0
+07,Castilla y León,Castilla y León,2021,Labour trafficking,1,0
+07,Castilla y León,Castilla y León,2022,Labour trafficking,2,0
+07,Castilla y León,Castilla y León,2023,Labour trafficking,11,0
+07,Castilla y León,Castilla y León,2024,Labour trafficking,46,0
+07,Castilla y León,Castilla y León,2025,Labour trafficking,15,0
+08,Castilla-La Mancha,Castilla-La Mancha,2021,Labour trafficking,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2022,Labour trafficking,26,0
+08,Castilla-La Mancha,Castilla-La Mancha,2023,Labour trafficking,30,0
+08,Castilla-La Mancha,Castilla-La Mancha,2024,Labour trafficking,10,0
+08,Castilla-La Mancha,Castilla-La Mancha,2025,Labour trafficking,204,0
+09,Cataluña,Cataluña,2021,Labour trafficking,6,0
+09,Cataluña,Cataluña,2022,Labour trafficking,2,0
+09,Cataluña,Cataluña,2023,Labour trafficking,2,0
+09,Cataluña,Cataluña,2024,Labour trafficking,66,0
+09,Cataluña,Cataluña,2025,Labour trafficking,27,0
+10,Comunitat Valenciana,Comunitat Valenciana,2021,Labour trafficking,2,0
+10,Comunitat Valenciana,Comunitat Valenciana,2022,Labour trafficking,4,0
+10,Comunitat Valenciana,Comunitat Valenciana,2023,Labour trafficking,35,0
+10,Comunitat Valenciana,Comunitat Valenciana,2024,Labour trafficking,35,0
+10,Comunitat Valenciana,Comunitat Valenciana,2025,Labour trafficking,6,0
+11,Extremadura,Extremadura,2021,Labour trafficking,0,0
+11,Extremadura,Extremadura,2022,Labour trafficking,0,0
+11,Extremadura,Extremadura,2023,Labour trafficking,0,0
+11,Extremadura,Extremadura,2024,Labour trafficking,0,0
+11,Extremadura,Extremadura,2025,Labour trafficking,0,0
+12,Galicia,Galicia,2021,Labour trafficking,0,0
+12,Galicia,Galicia,2022,Labour trafficking,0,0
+12,Galicia,Galicia,2023,Labour trafficking,27,0
+12,Galicia,Galicia,2024,Labour trafficking,0,0
+12,Galicia,Galicia,2025,Labour trafficking,4,0
+13,Madrid,Comunidad de Madrid,2021,Labour trafficking,5,0
+13,Madrid,Comunidad de Madrid,2022,Labour trafficking,3,0
+13,Madrid,Comunidad de Madrid,2023,Labour trafficking,6,0
+13,Madrid,Comunidad de Madrid,2024,Labour trafficking,4,0
+13,Madrid,Comunidad de Madrid,2025,Labour trafficking,2,0
+14,Murcia,Región de Murcia,2021,Labour trafficking,3,0
+14,Murcia,Región de Murcia,2022,Labour trafficking,27,0
+14,Murcia,Región de Murcia,2023,Labour trafficking,18,0
+14,Murcia,Región de Murcia,2024,Labour trafficking,0,0
+14,Murcia,Región de Murcia,2025,Labour trafficking,1,0
+15,Navarra,Comunidad Foral de Navarra,2021,Labour trafficking,0,0
+15,Navarra,Comunidad Foral de Navarra,2022,Labour trafficking,7,0
+15,Navarra,Comunidad Foral de Navarra,2023,Labour trafficking,5,0
+15,Navarra,Comunidad Foral de Navarra,2024,Labour trafficking,1,0
+15,Navarra,Comunidad Foral de Navarra,2025,Labour trafficking,3,0
+16,País Vasco,País Vasco,2021,Labour trafficking,0,0
+16,País Vasco,País Vasco,2022,Labour trafficking,1,0
+16,País Vasco,País Vasco,2023,Labour trafficking,17,0
+16,País Vasco,País Vasco,2024,Labour trafficking,13,0
+16,País Vasco,País Vasco,2025,Labour trafficking,2,0
+17,La Rioja,La Rioja,2021,Labour trafficking,0,0
+17,La Rioja,La Rioja,2022,Labour trafficking,0,0
+17,La Rioja,La Rioja,2023,Labour trafficking,0,0
+17,La Rioja,La Rioja,2024,Labour trafficking,0,0
+17,La Rioja,La Rioja,2025,Labour trafficking,27,0
+18,Ceuta,Ceuta,2021,Labour trafficking,0,0
+18,Ceuta,Ceuta,2022,Labour trafficking,0,0
+18,Ceuta,Ceuta,2023,Labour trafficking,0,0
+18,Ceuta,Ceuta,2024,Labour trafficking,0,0
+18,Ceuta,Ceuta,2025,Labour trafficking,0,0
+19,Melilla,Melilla,2021,Labour trafficking,0,0
+19,Melilla,Melilla,2022,Labour trafficking,1,0
+19,Melilla,Melilla,2023,Labour trafficking,0,0
+19,Melilla,Melilla,2024,Labour trafficking,0,0
+19,Melilla,Melilla,2025,Labour trafficking,2,0
+01,Andalucía,Andalucía,2021,Labour exploitation,254,0
+01,Andalucía,Andalucía,2022,Labour exploitation,141,0
+01,Andalucía,Andalucía,2023,Labour exploitation,91,0
+01,Andalucía,Andalucía,2024,Labour exploitation,157,0
+01,Andalucía,Andalucía,2025,Labour exploitation,83,0
+02,Aragón,Aragón,2021,Labour exploitation,1,0
+02,Aragón,Aragón,2022,Labour exploitation,10,0
+02,Aragón,Aragón,2023,Labour exploitation,24,0
+02,Aragón,Aragón,2024,Labour exploitation,24,0
+02,Aragón,Aragón,2025,Labour exploitation,44,0
+03,Asturias,Principado de Asturias,2021,Labour exploitation,3,0
+03,Asturias,Principado de Asturias,2022,Labour exploitation,3,0
+03,Asturias,Principado de Asturias,2023,Labour exploitation,20,0
+03,Asturias,Principado de Asturias,2024,Labour exploitation,23,0
+03,Asturias,Principado de Asturias,2025,Labour exploitation,23,0
+04,Illes Balears,Illes Balears,2021,Labour exploitation,4,0
+04,Illes Balears,Illes Balears,2022,Labour exploitation,0,0
+04,Illes Balears,Illes Balears,2023,Labour exploitation,2,0
+04,Illes Balears,Illes Balears,2024,Labour exploitation,168,0
+04,Illes Balears,Illes Balears,2025,Labour exploitation,12,0
+05,Canarias,Canarias,2021,Labour exploitation,0,0
+05,Canarias,Canarias,2022,Labour exploitation,1,0
+05,Canarias,Canarias,2023,Labour exploitation,5,0
+05,Canarias,Canarias,2024,Labour exploitation,1,0
+05,Canarias,Canarias,2025,Labour exploitation,41,0
+06,Cantabria,Cantabria,2021,Labour exploitation,2,0
+06,Cantabria,Cantabria,2022,Labour exploitation,0,0
+06,Cantabria,Cantabria,2023,Labour exploitation,6,0
+06,Cantabria,Cantabria,2024,Labour exploitation,9,0
+06,Cantabria,Cantabria,2025,Labour exploitation,0,0
+07,Castilla y León,Castilla y León,2021,Labour exploitation,25,0
+07,Castilla y León,Castilla y León,2022,Labour exploitation,50,0
+07,Castilla y León,Castilla y León,2023,Labour exploitation,64,0
+07,Castilla y León,Castilla y León,2024,Labour exploitation,121,0
+07,Castilla y León,Castilla y León,2025,Labour exploitation,36,0
+08,Castilla-La Mancha,Castilla-La Mancha,2021,Labour exploitation,29,0
+08,Castilla-La Mancha,Castilla-La Mancha,2022,Labour exploitation,97,0
+08,Castilla-La Mancha,Castilla-La Mancha,2023,Labour exploitation,95,0
+08,Castilla-La Mancha,Castilla-La Mancha,2024,Labour exploitation,58,0
+08,Castilla-La Mancha,Castilla-La Mancha,2025,Labour exploitation,77,0
+09,Cataluña,Cataluña,2021,Labour exploitation,79,0
+09,Cataluña,Cataluña,2022,Labour exploitation,72,0
+09,Cataluña,Cataluña,2023,Labour exploitation,76,0
+09,Cataluña,Cataluña,2024,Labour exploitation,90,0
+09,Cataluña,Cataluña,2025,Labour exploitation,117,0
+10,Comunitat Valenciana,Comunitat Valenciana,2021,Labour exploitation,20,0
+10,Comunitat Valenciana,Comunitat Valenciana,2022,Labour exploitation,59,0
+10,Comunitat Valenciana,Comunitat Valenciana,2023,Labour exploitation,107,0
+10,Comunitat Valenciana,Comunitat Valenciana,2024,Labour exploitation,64,0
+10,Comunitat Valenciana,Comunitat Valenciana,2025,Labour exploitation,91,0
+11,Extremadura,Extremadura,2021,Labour exploitation,0,0
+11,Extremadura,Extremadura,2022,Labour exploitation,4,0
+11,Extremadura,Extremadura,2023,Labour exploitation,5,0
+11,Extremadura,Extremadura,2024,Labour exploitation,13,0
+11,Extremadura,Extremadura,2025,Labour exploitation,8,0
+12,Galicia,Galicia,2021,Labour exploitation,27,0
+12,Galicia,Galicia,2022,Labour exploitation,2,0
+12,Galicia,Galicia,2023,Labour exploitation,31,0
+12,Galicia,Galicia,2024,Labour exploitation,76,0
+12,Galicia,Galicia,2025,Labour exploitation,4,0
+13,Madrid,Comunidad de Madrid,2021,Labour exploitation,0,0
+13,Madrid,Comunidad de Madrid,2022,Labour exploitation,1,0
+13,Madrid,Comunidad de Madrid,2023,Labour exploitation,2,0
+13,Madrid,Comunidad de Madrid,2024,Labour exploitation,3,0
+13,Madrid,Comunidad de Madrid,2025,Labour exploitation,2,0
+14,Murcia,Región de Murcia,2021,Labour exploitation,67,0
+14,Murcia,Región de Murcia,2022,Labour exploitation,54,0
+14,Murcia,Región de Murcia,2023,Labour exploitation,59,0
+14,Murcia,Región de Murcia,2024,Labour exploitation,73,0
+14,Murcia,Región de Murcia,2025,Labour exploitation,65,0
+15,Navarra,Comunidad Foral de Navarra,2021,Labour exploitation,2,0
+15,Navarra,Comunidad Foral de Navarra,2022,Labour exploitation,1,0
+15,Navarra,Comunidad Foral de Navarra,2023,Labour exploitation,6,0
+15,Navarra,Comunidad Foral de Navarra,2024,Labour exploitation,0,0
+15,Navarra,Comunidad Foral de Navarra,2025,Labour exploitation,15,0
+16,País Vasco,País Vasco,2021,Labour exploitation,0,0
+16,País Vasco,País Vasco,2022,Labour exploitation,3,0
+16,País Vasco,País Vasco,2023,Labour exploitation,2,0
+16,País Vasco,País Vasco,2024,Labour exploitation,0,0
+16,País Vasco,País Vasco,2025,Labour exploitation,0,0
+17,La Rioja,La Rioja,2021,Labour exploitation,0,0
+17,La Rioja,La Rioja,2022,Labour exploitation,5,0
+17,La Rioja,La Rioja,2023,Labour exploitation,0,0
+17,La Rioja,La Rioja,2024,Labour exploitation,25,0
+17,La Rioja,La Rioja,2025,Labour exploitation,0,0
+18,Ceuta,Ceuta,2021,Labour exploitation,0,0
+18,Ceuta,Ceuta,2022,Labour exploitation,0,0
+18,Ceuta,Ceuta,2023,Labour exploitation,0,0
+18,Ceuta,Ceuta,2024,Labour exploitation,0,0
+18,Ceuta,Ceuta,2025,Labour exploitation,0,0
+19,Melilla,Melilla,2021,Labour exploitation,1,0
+19,Melilla,Melilla,2022,Labour exploitation,13,0
+19,Melilla,Melilla,2023,Labour exploitation,17,0
+19,Melilla,Melilla,2024,Labour exploitation,0,0
+19,Melilla,Melilla,2025,Labour exploitation,0,0
+01,Andalucía,Andalucía,2021,Forced marriage,1,0
+01,Andalucía,Andalucía,2022,Forced marriage,1,0
+01,Andalucía,Andalucía,2023,Forced marriage,2,0
+01,Andalucía,Andalucía,2024,Forced marriage,2,0
+01,Andalucía,Andalucía,2025,Forced marriage,0,0
+02,Aragón,Aragón,2021,Forced marriage,0,0
+02,Aragón,Aragón,2022,Forced marriage,0,0
+02,Aragón,Aragón,2023,Forced marriage,1,0
+02,Aragón,Aragón,2024,Forced marriage,0,0
+02,Aragón,Aragón,2025,Forced marriage,0,0
+03,Asturias,Principado de Asturias,2021,Forced marriage,0,0
+03,Asturias,Principado de Asturias,2022,Forced marriage,0,0
+03,Asturias,Principado de Asturias,2023,Forced marriage,0,0
+03,Asturias,Principado de Asturias,2024,Forced marriage,1,0
+03,Asturias,Principado de Asturias,2025,Forced marriage,0,0
+04,Illes Balears,Illes Balears,2021,Forced marriage,0,0
+04,Illes Balears,Illes Balears,2022,Forced marriage,0,0
+04,Illes Balears,Illes Balears,2023,Forced marriage,0,0
+04,Illes Balears,Illes Balears,2024,Forced marriage,0,0
+04,Illes Balears,Illes Balears,2025,Forced marriage,0,0
+05,Canarias,Canarias,2021,Forced marriage,0,0
+05,Canarias,Canarias,2022,Forced marriage,0,0
+05,Canarias,Canarias,2023,Forced marriage,0,0
+05,Canarias,Canarias,2024,Forced marriage,1,0
+05,Canarias,Canarias,2025,Forced marriage,0,0
+06,Cantabria,Cantabria,2021,Forced marriage,0,0
+06,Cantabria,Cantabria,2022,Forced marriage,0,0
+06,Cantabria,Cantabria,2023,Forced marriage,0,0
+06,Cantabria,Cantabria,2024,Forced marriage,0,0
+06,Cantabria,Cantabria,2025,Forced marriage,0,0
+07,Castilla y León,Castilla y León,2021,Forced marriage,0,0
+07,Castilla y León,Castilla y León,2022,Forced marriage,0,0
+07,Castilla y León,Castilla y León,2023,Forced marriage,0,0
+07,Castilla y León,Castilla y León,2024,Forced marriage,0,0
+07,Castilla y León,Castilla y León,2025,Forced marriage,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2021,Forced marriage,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2022,Forced marriage,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2023,Forced marriage,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2024,Forced marriage,2,0
+08,Castilla-La Mancha,Castilla-La Mancha,2025,Forced marriage,0,0
+09,Cataluña,Cataluña,2021,Forced marriage,0,0
+09,Cataluña,Cataluña,2022,Forced marriage,0,0
+09,Cataluña,Cataluña,2023,Forced marriage,2,0
+09,Cataluña,Cataluña,2024,Forced marriage,0,0
+09,Cataluña,Cataluña,2025,Forced marriage,1,0
+10,Comunitat Valenciana,Comunitat Valenciana,2021,Forced marriage,0,0
+10,Comunitat Valenciana,Comunitat Valenciana,2022,Forced marriage,1,0
+10,Comunitat Valenciana,Comunitat Valenciana,2023,Forced marriage,0,0
+10,Comunitat Valenciana,Comunitat Valenciana,2024,Forced marriage,2,0
+10,Comunitat Valenciana,Comunitat Valenciana,2025,Forced marriage,0,0
+11,Extremadura,Extremadura,2021,Forced marriage,0,0
+11,Extremadura,Extremadura,2022,Forced marriage,0,0
+11,Extremadura,Extremadura,2023,Forced marriage,0,0
+11,Extremadura,Extremadura,2024,Forced marriage,0,0
+11,Extremadura,Extremadura,2025,Forced marriage,0,0
+12,Galicia,Galicia,2021,Forced marriage,0,0
+12,Galicia,Galicia,2022,Forced marriage,0,0
+12,Galicia,Galicia,2023,Forced marriage,0,0
+12,Galicia,Galicia,2024,Forced marriage,0,0
+12,Galicia,Galicia,2025,Forced marriage,0,0
+13,Madrid,Comunidad de Madrid,2021,Forced marriage,1,0
+13,Madrid,Comunidad de Madrid,2022,Forced marriage,0,0
+13,Madrid,Comunidad de Madrid,2023,Forced marriage,0,0
+13,Madrid,Comunidad de Madrid,2024,Forced marriage,0,0
+13,Madrid,Comunidad de Madrid,2025,Forced marriage,0,0
+14,Murcia,Región de Murcia,2021,Forced marriage,0,0
+14,Murcia,Región de Murcia,2022,Forced marriage,0,0
+14,Murcia,Región de Murcia,2023,Forced marriage,0,0
+14,Murcia,Región de Murcia,2024,Forced marriage,0,0
+14,Murcia,Región de Murcia,2025,Forced marriage,0,0
+15,Navarra,Comunidad Foral de Navarra,2021,Forced marriage,0,0
+15,Navarra,Comunidad Foral de Navarra,2022,Forced marriage,0,0
+15,Navarra,Comunidad Foral de Navarra,2023,Forced marriage,0,0
+15,Navarra,Comunidad Foral de Navarra,2024,Forced marriage,0,0
+15,Navarra,Comunidad Foral de Navarra,2025,Forced marriage,0,0
+16,País Vasco,País Vasco,2021,Forced marriage,0,0
+16,País Vasco,País Vasco,2022,Forced marriage,0,0
+16,País Vasco,País Vasco,2023,Forced marriage,0,0
+16,País Vasco,País Vasco,2024,Forced marriage,0,0
+16,País Vasco,País Vasco,2025,Forced marriage,0,0
+17,La Rioja,La Rioja,2021,Forced marriage,0,0
+17,La Rioja,La Rioja,2022,Forced marriage,0,0
+17,La Rioja,La Rioja,2023,Forced marriage,0,0
+17,La Rioja,La Rioja,2024,Forced marriage,0,0
+17,La Rioja,La Rioja,2025,Forced marriage,0,0
+18,Ceuta,Ceuta,2021,Forced marriage,0,0
+18,Ceuta,Ceuta,2022,Forced marriage,0,0
+18,Ceuta,Ceuta,2023,Forced marriage,0,0
+18,Ceuta,Ceuta,2024,Forced marriage,0,0
+18,Ceuta,Ceuta,2025,Forced marriage,0,0
+19,Melilla,Melilla,2021,Forced marriage,0,0
+19,Melilla,Melilla,2022,Forced marriage,0,0
+19,Melilla,Melilla,2023,Forced marriage,0,0
+19,Melilla,Melilla,2024,Forced marriage,0,0
+19,Melilla,Melilla,2025,Forced marriage,0,0
+01,Andalucía,Andalucía,2021,Forced criminality,0,1
+01,Andalucía,Andalucía,2022,Forced criminality,0,1
+01,Andalucía,Andalucía,2023,Forced criminality,0,1
+01,Andalucía,Andalucía,2024,Forced criminality,0,1
+01,Andalucía,Andalucía,2025,Forced criminality,40,1
+02,Aragón,Aragón,2021,Forced criminality,0,1
+02,Aragón,Aragón,2022,Forced criminality,0,1
+02,Aragón,Aragón,2023,Forced criminality,0,1
+02,Aragón,Aragón,2024,Forced criminality,0,1
+02,Aragón,Aragón,2025,Forced criminality,0,1
+03,Asturias,Principado de Asturias,2021,Forced criminality,0,1
+03,Asturias,Principado de Asturias,2022,Forced criminality,0,1
+03,Asturias,Principado de Asturias,2023,Forced criminality,0,1
+03,Asturias,Principado de Asturias,2024,Forced criminality,0,1
+03,Asturias,Principado de Asturias,2025,Forced criminality,0,1
+04,Illes Balears,Illes Balears,2021,Forced criminality,0,1
+04,Illes Balears,Illes Balears,2022,Forced criminality,0,1
+04,Illes Balears,Illes Balears,2023,Forced criminality,0,1
+04,Illes Balears,Illes Balears,2024,Forced criminality,0,1
+04,Illes Balears,Illes Balears,2025,Forced criminality,0,1
+05,Canarias,Canarias,2021,Forced criminality,0,1
+05,Canarias,Canarias,2022,Forced criminality,0,1
+05,Canarias,Canarias,2023,Forced criminality,0,1
+05,Canarias,Canarias,2024,Forced criminality,0,1
+05,Canarias,Canarias,2025,Forced criminality,0,1
+06,Cantabria,Cantabria,2021,Forced criminality,0,1
+06,Cantabria,Cantabria,2022,Forced criminality,0,1
+06,Cantabria,Cantabria,2023,Forced criminality,0,1
+06,Cantabria,Cantabria,2024,Forced criminality,0,1
+06,Cantabria,Cantabria,2025,Forced criminality,0,1
+07,Castilla y León,Castilla y León,2021,Forced criminality,0,1
+07,Castilla y León,Castilla y León,2022,Forced criminality,2,1
+07,Castilla y León,Castilla y León,2023,Forced criminality,0,1
+07,Castilla y León,Castilla y León,2024,Forced criminality,0,1
+07,Castilla y León,Castilla y León,2025,Forced criminality,0,1
+08,Castilla-La Mancha,Castilla-La Mancha,2021,Forced criminality,0,1
+08,Castilla-La Mancha,Castilla-La Mancha,2022,Forced criminality,0,1
+08,Castilla-La Mancha,Castilla-La Mancha,2023,Forced criminality,0,1
+08,Castilla-La Mancha,Castilla-La Mancha,2024,Forced criminality,0,1
+08,Castilla-La Mancha,Castilla-La Mancha,2025,Forced criminality,0,1
+09,Cataluña,Cataluña,2021,Forced criminality,0,1
+09,Cataluña,Cataluña,2022,Forced criminality,0,1
+09,Cataluña,Cataluña,2023,Forced criminality,6,1
+09,Cataluña,Cataluña,2024,Forced criminality,3,1
+09,Cataluña,Cataluña,2025,Forced criminality,6,1
+10,Comunitat Valenciana,Comunitat Valenciana,2021,Forced criminality,0,1
+10,Comunitat Valenciana,Comunitat Valenciana,2022,Forced criminality,0,1
+10,Comunitat Valenciana,Comunitat Valenciana,2023,Forced criminality,0,1
+10,Comunitat Valenciana,Comunitat Valenciana,2024,Forced criminality,0,1
+10,Comunitat Valenciana,Comunitat Valenciana,2025,Forced criminality,1,1
+11,Extremadura,Extremadura,2021,Forced criminality,0,1
+11,Extremadura,Extremadura,2022,Forced criminality,0,1
+11,Extremadura,Extremadura,2023,Forced criminality,0,1
+11,Extremadura,Extremadura,2024,Forced criminality,0,1
+11,Extremadura,Extremadura,2025,Forced criminality,0,1
+12,Galicia,Galicia,2021,Forced criminality,0,1
+12,Galicia,Galicia,2022,Forced criminality,0,1
+12,Galicia,Galicia,2023,Forced criminality,0,1
+12,Galicia,Galicia,2024,Forced criminality,0,1
+12,Galicia,Galicia,2025,Forced criminality,0,1
+13,Madrid,Comunidad de Madrid,2021,Forced criminality,0,1
+13,Madrid,Comunidad de Madrid,2022,Forced criminality,0,1
+13,Madrid,Comunidad de Madrid,2023,Forced criminality,0,1
+13,Madrid,Comunidad de Madrid,2024,Forced criminality,0,1
+13,Madrid,Comunidad de Madrid,2025,Forced criminality,40,1
+14,Murcia,Región de Murcia,2021,Forced criminality,0,1
+14,Murcia,Región de Murcia,2022,Forced criminality,0,1
+14,Murcia,Región de Murcia,2023,Forced criminality,0,1
+14,Murcia,Región de Murcia,2024,Forced criminality,0,1
+14,Murcia,Región de Murcia,2025,Forced criminality,0,1
+15,Navarra,Comunidad Foral de Navarra,2021,Forced criminality,0,1
+15,Navarra,Comunidad Foral de Navarra,2022,Forced criminality,0,1
+15,Navarra,Comunidad Foral de Navarra,2023,Forced criminality,0,1
+15,Navarra,Comunidad Foral de Navarra,2024,Forced criminality,0,1
+15,Navarra,Comunidad Foral de Navarra,2025,Forced criminality,0,1
+16,País Vasco,País Vasco,2021,Forced criminality,0,1
+16,País Vasco,País Vasco,2022,Forced criminality,0,1
+16,País Vasco,País Vasco,2023,Forced criminality,0,1
+16,País Vasco,País Vasco,2024,Forced criminality,0,1
+16,País Vasco,País Vasco,2025,Forced criminality,0,1
+17,La Rioja,La Rioja,2021,Forced criminality,0,1
+17,La Rioja,La Rioja,2022,Forced criminality,0,1
+17,La Rioja,La Rioja,2023,Forced criminality,0,1
+17,La Rioja,La Rioja,2024,Forced criminality,0,1
+17,La Rioja,La Rioja,2025,Forced criminality,0,1
+18,Ceuta,Ceuta,2021,Forced criminality,0,1
+18,Ceuta,Ceuta,2022,Forced criminality,0,1
+18,Ceuta,Ceuta,2023,Forced criminality,0,1
+18,Ceuta,Ceuta,2024,Forced criminality,0,1
+18,Ceuta,Ceuta,2025,Forced criminality,0,1
+19,Melilla,Melilla,2021,Forced criminality,0,1
+19,Melilla,Melilla,2022,Forced criminality,7,1
+19,Melilla,Melilla,2023,Forced criminality,0,1
+19,Melilla,Melilla,2024,Forced criminality,0,1
+19,Melilla,Melilla,2025,Forced criminality,5,1
+01,Andalucía,Andalucía,2021,Forced begging,0,0
+01,Andalucía,Andalucía,2022,Forced begging,0,0
+01,Andalucía,Andalucía,2023,Forced begging,1,0
+01,Andalucía,Andalucía,2024,Forced begging,0,0
+01,Andalucía,Andalucía,2025,Forced begging,0,0
+02,Aragón,Aragón,2021,Forced begging,0,0
+02,Aragón,Aragón,2022,Forced begging,0,0
+02,Aragón,Aragón,2023,Forced begging,0,0
+02,Aragón,Aragón,2024,Forced begging,0,0
+02,Aragón,Aragón,2025,Forced begging,0,0
+03,Asturias,Principado de Asturias,2021,Forced begging,0,0
+03,Asturias,Principado de Asturias,2022,Forced begging,0,0
+03,Asturias,Principado de Asturias,2023,Forced begging,0,0
+03,Asturias,Principado de Asturias,2024,Forced begging,0,0
+03,Asturias,Principado de Asturias,2025,Forced begging,0,0
+04,Illes Balears,Illes Balears,2021,Forced begging,0,0
+04,Illes Balears,Illes Balears,2022,Forced begging,0,0
+04,Illes Balears,Illes Balears,2023,Forced begging,0,0
+04,Illes Balears,Illes Balears,2024,Forced begging,0,0
+04,Illes Balears,Illes Balears,2025,Forced begging,0,0
+05,Canarias,Canarias,2021,Forced begging,0,0
+05,Canarias,Canarias,2022,Forced begging,0,0
+05,Canarias,Canarias,2023,Forced begging,0,0
+05,Canarias,Canarias,2024,Forced begging,0,0
+05,Canarias,Canarias,2025,Forced begging,0,0
+06,Cantabria,Cantabria,2021,Forced begging,0,0
+06,Cantabria,Cantabria,2022,Forced begging,0,0
+06,Cantabria,Cantabria,2023,Forced begging,0,0
+06,Cantabria,Cantabria,2024,Forced begging,0,0
+06,Cantabria,Cantabria,2025,Forced begging,0,0
+07,Castilla y León,Castilla y León,2021,Forced begging,0,0
+07,Castilla y León,Castilla y León,2022,Forced begging,0,0
+07,Castilla y León,Castilla y León,2023,Forced begging,0,0
+07,Castilla y León,Castilla y León,2024,Forced begging,0,0
+07,Castilla y León,Castilla y León,2025,Forced begging,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2021,Forced begging,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2022,Forced begging,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2023,Forced begging,1,0
+08,Castilla-La Mancha,Castilla-La Mancha,2024,Forced begging,0,0
+08,Castilla-La Mancha,Castilla-La Mancha,2025,Forced begging,0,0
+09,Cataluña,Cataluña,2021,Forced begging,0,0
+09,Cataluña,Cataluña,2022,Forced begging,0,0
+09,Cataluña,Cataluña,2023,Forced begging,0,0
+09,Cataluña,Cataluña,2024,Forced begging,0,0
+09,Cataluña,Cataluña,2025,Forced begging,1,0
+10,Comunitat Valenciana,Comunitat Valenciana,2021,Forced begging,0,0
+10,Comunitat Valenciana,Comunitat Valenciana,2022,Forced begging,0,0
+10,Comunitat Valenciana,Comunitat Valenciana,2023,Forced begging,0,0
+10,Comunitat Valenciana,Comunitat Valenciana,2024,Forced begging,0,0
+10,Comunitat Valenciana,Comunitat Valenciana,2025,Forced begging,0,0
+11,Extremadura,Extremadura,2021,Forced begging,0,0
+11,Extremadura,Extremadura,2022,Forced begging,0,0
+11,Extremadura,Extremadura,2023,Forced begging,0,0
+11,Extremadura,Extremadura,2024,Forced begging,0,0
+11,Extremadura,Extremadura,2025,Forced begging,0,0
+12,Galicia,Galicia,2021,Forced begging,0,0
+12,Galicia,Galicia,2022,Forced begging,0,0
+12,Galicia,Galicia,2023,Forced begging,0,0
+12,Galicia,Galicia,2024,Forced begging,0,0
+12,Galicia,Galicia,2025,Forced begging,0,0
+13,Madrid,Comunidad de Madrid,2021,Forced begging,0,0
+13,Madrid,Comunidad de Madrid,2022,Forced begging,0,0
+13,Madrid,Comunidad de Madrid,2023,Forced begging,0,0
+13,Madrid,Comunidad de Madrid,2024,Forced begging,0,0
+13,Madrid,Comunidad de Madrid,2025,Forced begging,0,0
+14,Murcia,Región de Murcia,2021,Forced begging,0,0
+14,Murcia,Región de Murcia,2022,Forced begging,0,0
+14,Murcia,Región de Murcia,2023,Forced begging,0,0
+14,Murcia,Región de Murcia,2024,Forced begging,0,0
+14,Murcia,Región de Murcia,2025,Forced begging,0,0
+15,Navarra,Comunidad Foral de Navarra,2021,Forced begging,0,0
+15,Navarra,Comunidad Foral de Navarra,2022,Forced begging,0,0
+15,Navarra,Comunidad Foral de Navarra,2023,Forced begging,0,0
+15,Navarra,Comunidad Foral de Navarra,2024,Forced begging,0,0
+15,Navarra,Comunidad Foral de Navarra,2025,Forced begging,0,0
+16,País Vasco,País Vasco,2021,Forced begging,0,0
+16,País Vasco,País Vasco,2022,Forced begging,0,0
+16,País Vasco,País Vasco,2023,Forced begging,0,0
+16,País Vasco,País Vasco,2024,Forced begging,0,0
+16,País Vasco,País Vasco,2025,Forced begging,1,0
+17,La Rioja,La Rioja,2021,Forced begging,0,0
+17,La Rioja,La Rioja,2022,Forced begging,0,0
+17,La Rioja,La Rioja,2023,Forced begging,0,0
+17,La Rioja,La Rioja,2024,Forced begging,0,0
+17,La Rioja,La Rioja,2025,Forced begging,0,0
+18,Ceuta,Ceuta,2021,Forced begging,0,0
+18,Ceuta,Ceuta,2022,Forced begging,0,0
+18,Ceuta,Ceuta,2023,Forced begging,0,0
+18,Ceuta,Ceuta,2024,Forced begging,0,0
+18,Ceuta,Ceuta,2025,Forced begging,0,0
+19,Melilla,Melilla,2021,Forced begging,0,0
+19,Melilla,Melilla,2022,Forced begging,0,0
+19,Melilla,Melilla,2023,Forced begging,0,0
+19,Melilla,Melilla,2024,Forced begging,0,0
+19,Melilla,Melilla,2025,Forced begging,0,0

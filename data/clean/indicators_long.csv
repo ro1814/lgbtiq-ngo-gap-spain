@@ -1,0 +1,894 @@
+ine_code,region,year,indicator,value,source
+01,Andalucía,2025,population,8676713,"INE ECP table 56943, 1 Jan 2025"
+01,Andalucía,2021,hate_crimes_sogi,64,Interior crime statistics portal
+01,Andalucía,2021,hate_crimes_all_motives,191,Interior crime statistics portal
+01,Andalucía,2021,victims_sex_trafficking,27,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2021,victims_sexual_exploitation,226,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2021,victims_labour_trafficking,28,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2021,victims_labour_exploitation,254,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2021,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2022,hate_crimes_sogi,68,Interior crime statistics portal
+01,Andalucía,2022,hate_crimes_all_motives,207,Interior crime statistics portal
+01,Andalucía,2022,victims_sex_trafficking,26,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2022,victims_sexual_exploitation,148,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2022,victims_labour_trafficking,17,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2022,victims_labour_exploitation,141,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2022,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2023,hate_crimes_sogi,80,Interior crime statistics portal
+01,Andalucía,2023,hate_crimes_all_motives,330,Interior crime statistics portal
+01,Andalucía,2023,victims_sex_trafficking,89,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2023,victims_sexual_exploitation,123,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2023,victims_labour_trafficking,40,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2023,victims_labour_exploitation,91,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2023,victims_forced_marriage,2,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2023,victims_forced_begging,1,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2024,hate_crimes_sogi,81,Interior crime statistics portal
+01,Andalucía,2024,hate_crimes_all_motives,223,Interior crime statistics portal
+01,Andalucía,2024,victims_sex_trafficking,31,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2024,victims_sexual_exploitation,154,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2024,victims_labour_trafficking,6,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2024,victims_labour_exploitation,157,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2024,victims_forced_marriage,2,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2025,hate_crimes_sogi,82,Interior crime statistics portal
+01,Andalucía,2025,hate_crimes_all_motives,295,Interior crime statistics portal
+01,Andalucía,2025,victims_sex_trafficking,69,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2025,victims_sexual_exploitation,85,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2025,victims_labour_trafficking,41,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2025,victims_labour_exploitation,83,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2025,victims_forced_criminality,40,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+01,Andalucía,2026,ngos_in_directory,2,"Own NGO directory, Dec 2026"
+02,Aragón,2025,population,1364621,"INE ECP table 56943, 1 Jan 2025"
+02,Aragón,2021,hate_crimes_sogi,13,Interior crime statistics portal
+02,Aragón,2021,hate_crimes_all_motives,40,Interior crime statistics portal
+02,Aragón,2021,victims_sex_trafficking,3,CITCO Balance 2021-2025 (typed)
+02,Aragón,2021,victims_sexual_exploitation,7,CITCO Balance 2021-2025 (typed)
+02,Aragón,2021,victims_labour_trafficking,5,CITCO Balance 2021-2025 (typed)
+02,Aragón,2021,victims_labour_exploitation,1,CITCO Balance 2021-2025 (typed)
+02,Aragón,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2022,hate_crimes_sogi,9,Interior crime statistics portal
+02,Aragón,2022,hate_crimes_all_motives,31,Interior crime statistics portal
+02,Aragón,2022,victims_sex_trafficking,7,CITCO Balance 2021-2025 (typed)
+02,Aragón,2022,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+02,Aragón,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2022,victims_labour_exploitation,10,CITCO Balance 2021-2025 (typed)
+02,Aragón,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2023,hate_crimes_sogi,15,Interior crime statistics portal
+02,Aragón,2023,hate_crimes_all_motives,41,Interior crime statistics portal
+02,Aragón,2023,victims_sex_trafficking,1,CITCO Balance 2021-2025 (typed)
+02,Aragón,2023,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+02,Aragón,2023,victims_labour_trafficking,4,CITCO Balance 2021-2025 (typed)
+02,Aragón,2023,victims_labour_exploitation,24,CITCO Balance 2021-2025 (typed)
+02,Aragón,2023,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+02,Aragón,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2024,hate_crimes_sogi,13,Interior crime statistics portal
+02,Aragón,2024,hate_crimes_all_motives,52,Interior crime statistics portal
+02,Aragón,2024,victims_sex_trafficking,7,CITCO Balance 2021-2025 (typed)
+02,Aragón,2024,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+02,Aragón,2024,victims_labour_trafficking,41,CITCO Balance 2021-2025 (typed)
+02,Aragón,2024,victims_labour_exploitation,24,CITCO Balance 2021-2025 (typed)
+02,Aragón,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2025,hate_crimes_sogi,15,Interior crime statistics portal
+02,Aragón,2025,hate_crimes_all_motives,55,Interior crime statistics portal
+02,Aragón,2025,victims_sex_trafficking,5,CITCO Balance 2021-2025 (typed)
+02,Aragón,2025,victims_sexual_exploitation,7,CITCO Balance 2021-2025 (typed)
+02,Aragón,2025,victims_labour_trafficking,43,CITCO Balance 2021-2025 (typed)
+02,Aragón,2025,victims_labour_exploitation,44,CITCO Balance 2021-2025 (typed)
+02,Aragón,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+02,Aragón,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+03,Asturias,2025,population,1015128,"INE ECP table 56943, 1 Jan 2025"
+03,Asturias,2021,hate_crimes_sogi,10,Interior crime statistics portal
+03,Asturias,2021,hate_crimes_all_motives,40,Interior crime statistics portal
+03,Asturias,2021,victims_sex_trafficking,12,CITCO Balance 2021-2025 (typed)
+03,Asturias,2021,victims_sexual_exploitation,7,CITCO Balance 2021-2025 (typed)
+03,Asturias,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2021,victims_labour_exploitation,3,CITCO Balance 2021-2025 (typed)
+03,Asturias,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2022,hate_crimes_sogi,9,Interior crime statistics portal
+03,Asturias,2022,hate_crimes_all_motives,36,Interior crime statistics portal
+03,Asturias,2022,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2022,victims_sexual_exploitation,4,CITCO Balance 2021-2025 (typed)
+03,Asturias,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2022,victims_labour_exploitation,3,CITCO Balance 2021-2025 (typed)
+03,Asturias,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2023,hate_crimes_sogi,10,Interior crime statistics portal
+03,Asturias,2023,hate_crimes_all_motives,70,Interior crime statistics portal
+03,Asturias,2023,victims_sex_trafficking,3,CITCO Balance 2021-2025 (typed)
+03,Asturias,2023,victims_sexual_exploitation,8,CITCO Balance 2021-2025 (typed)
+03,Asturias,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2023,victims_labour_exploitation,20,CITCO Balance 2021-2025 (typed)
+03,Asturias,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2024,hate_crimes_sogi,9,Interior crime statistics portal
+03,Asturias,2024,hate_crimes_all_motives,45,Interior crime statistics portal
+03,Asturias,2024,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2024,victims_sexual_exploitation,8,CITCO Balance 2021-2025 (typed)
+03,Asturias,2024,victims_labour_trafficking,8,CITCO Balance 2021-2025 (typed)
+03,Asturias,2024,victims_labour_exploitation,23,CITCO Balance 2021-2025 (typed)
+03,Asturias,2024,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+03,Asturias,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2025,hate_crimes_sogi,13,Interior crime statistics portal
+03,Asturias,2025,hate_crimes_all_motives,71,Interior crime statistics portal
+03,Asturias,2025,victims_sex_trafficking,4,CITCO Balance 2021-2025 (typed)
+03,Asturias,2025,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2025,victims_labour_trafficking,1,CITCO Balance 2021-2025 (typed)
+03,Asturias,2025,victims_labour_exploitation,23,CITCO Balance 2021-2025 (typed)
+03,Asturias,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+03,Asturias,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+04,Illes Balears,2025,population,1249844,"INE ECP table 56943, 1 Jan 2025"
+04,Illes Balears,2021,hate_crimes_sogi,10,Interior crime statistics portal
+04,Illes Balears,2021,hate_crimes_all_motives,56,Interior crime statistics portal
+04,Illes Balears,2021,victims_sex_trafficking,12,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2021,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2021,victims_labour_exploitation,4,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2022,hate_crimes_sogi,2,Interior crime statistics portal
+04,Illes Balears,2022,hate_crimes_all_motives,39,Interior crime statistics portal
+04,Illes Balears,2022,victims_sex_trafficking,1,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2022,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2022,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2023,hate_crimes_sogi,9,Interior crime statistics portal
+04,Illes Balears,2023,hate_crimes_all_motives,57,Interior crime statistics portal
+04,Illes Balears,2023,victims_sex_trafficking,3,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2023,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2023,victims_labour_exploitation,2,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2024,hate_crimes_sogi,11,Interior crime statistics portal
+04,Illes Balears,2024,hate_crimes_all_motives,51,Interior crime statistics portal
+04,Illes Balears,2024,victims_sex_trafficking,5,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2024,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2024,victims_labour_trafficking,10,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2024,victims_labour_exploitation,168,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2025,hate_crimes_sogi,21,Interior crime statistics portal
+04,Illes Balears,2025,hate_crimes_all_motives,66,Interior crime statistics portal
+04,Illes Balears,2025,victims_sex_trafficking,18,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2025,victims_sexual_exploitation,8,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2025,victims_labour_trafficking,12,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2025,victims_labour_exploitation,12,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+04,Illes Balears,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+05,Canarias,2025,population,2258866,"INE ECP table 56943, 1 Jan 2025"
+05,Canarias,2021,hate_crimes_sogi,15,Interior crime statistics portal
+05,Canarias,2021,hate_crimes_all_motives,66,Interior crime statistics portal
+05,Canarias,2021,victims_sex_trafficking,4,CITCO Balance 2021-2025 (typed)
+05,Canarias,2021,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2021,victims_labour_trafficking,1,CITCO Balance 2021-2025 (typed)
+05,Canarias,2021,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2022,hate_crimes_sogi,18,Interior crime statistics portal
+05,Canarias,2022,hate_crimes_all_motives,78,Interior crime statistics portal
+05,Canarias,2022,victims_sex_trafficking,2,CITCO Balance 2021-2025 (typed)
+05,Canarias,2022,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+05,Canarias,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2022,victims_labour_exploitation,1,CITCO Balance 2021-2025 (typed)
+05,Canarias,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2023,hate_crimes_sogi,35,Interior crime statistics portal
+05,Canarias,2023,hate_crimes_all_motives,84,Interior crime statistics portal
+05,Canarias,2023,victims_sex_trafficking,13,CITCO Balance 2021-2025 (typed)
+05,Canarias,2023,victims_sexual_exploitation,8,CITCO Balance 2021-2025 (typed)
+05,Canarias,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2023,victims_labour_exploitation,5,CITCO Balance 2021-2025 (typed)
+05,Canarias,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2024,hate_crimes_sogi,26,Interior crime statistics portal
+05,Canarias,2024,hate_crimes_all_motives,78,Interior crime statistics portal
+05,Canarias,2024,victims_sex_trafficking,43,CITCO Balance 2021-2025 (typed)
+05,Canarias,2024,victims_sexual_exploitation,4,CITCO Balance 2021-2025 (typed)
+05,Canarias,2024,victims_labour_trafficking,6,CITCO Balance 2021-2025 (typed)
+05,Canarias,2024,victims_labour_exploitation,1,CITCO Balance 2021-2025 (typed)
+05,Canarias,2024,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+05,Canarias,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2025,hate_crimes_sogi,27,Interior crime statistics portal
+05,Canarias,2025,hate_crimes_all_motives,86,Interior crime statistics portal
+05,Canarias,2025,victims_sex_trafficking,53,CITCO Balance 2021-2025 (typed)
+05,Canarias,2025,victims_sexual_exploitation,8,CITCO Balance 2021-2025 (typed)
+05,Canarias,2025,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2025,victims_labour_exploitation,41,CITCO Balance 2021-2025 (typed)
+05,Canarias,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+05,Canarias,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+06,Cantabria,2025,population,593623,"INE ECP table 56943, 1 Jan 2025"
+06,Cantabria,2021,hate_crimes_sogi,4,Interior crime statistics portal
+06,Cantabria,2021,hate_crimes_all_motives,13,Interior crime statistics portal
+06,Cantabria,2021,victims_sex_trafficking,2,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2021,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2021,victims_labour_exploitation,2,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2022,hate_crimes_sogi,6,Interior crime statistics portal
+06,Cantabria,2022,hate_crimes_all_motives,28,Interior crime statistics portal
+06,Cantabria,2022,victims_sex_trafficking,3,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2022,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2022,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2023,hate_crimes_sogi,2,Interior crime statistics portal
+06,Cantabria,2023,hate_crimes_all_motives,20,Interior crime statistics portal
+06,Cantabria,2023,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2023,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2023,victims_labour_exploitation,6,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2024,hate_crimes_sogi,10,Interior crime statistics portal
+06,Cantabria,2024,hate_crimes_all_motives,22,Interior crime statistics portal
+06,Cantabria,2024,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2024,victims_sexual_exploitation,3,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2024,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2024,victims_labour_exploitation,9,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2025,hate_crimes_sogi,10,Interior crime statistics portal
+06,Cantabria,2025,hate_crimes_all_motives,34,Interior crime statistics portal
+06,Cantabria,2025,victims_sex_trafficking,1,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2025,victims_sexual_exploitation,4,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2025,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2025,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+06,Cantabria,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+07,Castilla y León,2025,population,2401221,"INE ECP table 56943, 1 Jan 2025"
+07,Castilla y León,2021,hate_crimes_sogi,18,Interior crime statistics portal
+07,Castilla y León,2021,hate_crimes_all_motives,90,Interior crime statistics portal
+07,Castilla y León,2021,victims_sex_trafficking,17,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2021,victims_sexual_exploitation,34,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2021,victims_labour_trafficking,1,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2021,victims_labour_exploitation,25,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2022,hate_crimes_sogi,15,Interior crime statistics portal
+07,Castilla y León,2022,hate_crimes_all_motives,64,Interior crime statistics portal
+07,Castilla y León,2022,victims_sex_trafficking,9,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2022,victims_sexual_exploitation,21,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2022,victims_labour_trafficking,2,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2022,victims_labour_exploitation,50,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2022,victims_forced_criminality,2,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2023,hate_crimes_sogi,28,Interior crime statistics portal
+07,Castilla y León,2023,hate_crimes_all_motives,115,Interior crime statistics portal
+07,Castilla y León,2023,victims_sex_trafficking,25,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2023,victims_sexual_exploitation,5,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2023,victims_labour_trafficking,11,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2023,victims_labour_exploitation,64,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2024,hate_crimes_sogi,17,Interior crime statistics portal
+07,Castilla y León,2024,hate_crimes_all_motives,93,Interior crime statistics portal
+07,Castilla y León,2024,victims_sex_trafficking,10,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2024,victims_sexual_exploitation,3,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2024,victims_labour_trafficking,46,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2024,victims_labour_exploitation,121,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2025,hate_crimes_sogi,20,Interior crime statistics portal
+07,Castilla y León,2025,hate_crimes_all_motives,136,Interior crime statistics portal
+07,Castilla y León,2025,victims_sex_trafficking,19,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2025,victims_sexual_exploitation,3,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2025,victims_labour_trafficking,15,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2025,victims_labour_exploitation,36,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+07,Castilla y León,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+08,Castilla-La Mancha,2025,population,2126378,"INE ECP table 56943, 1 Jan 2025"
+08,Castilla-La Mancha,2021,hate_crimes_sogi,7,Interior crime statistics portal
+08,Castilla-La Mancha,2021,hate_crimes_all_motives,46,Interior crime statistics portal
+08,Castilla-La Mancha,2021,victims_sex_trafficking,4,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2021,victims_sexual_exploitation,11,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2021,victims_labour_exploitation,29,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2022,hate_crimes_sogi,20,Interior crime statistics portal
+08,Castilla-La Mancha,2022,hate_crimes_all_motives,75,Interior crime statistics portal
+08,Castilla-La Mancha,2022,victims_sex_trafficking,3,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2022,victims_sexual_exploitation,4,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2022,victims_labour_trafficking,26,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2022,victims_labour_exploitation,97,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2023,hate_crimes_sogi,12,Interior crime statistics portal
+08,Castilla-La Mancha,2023,hate_crimes_all_motives,81,Interior crime statistics portal
+08,Castilla-La Mancha,2023,victims_sex_trafficking,6,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2023,victims_sexual_exploitation,4,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2023,victims_labour_trafficking,30,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2023,victims_labour_exploitation,95,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2023,victims_forced_begging,1,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2024,hate_crimes_sogi,16,Interior crime statistics portal
+08,Castilla-La Mancha,2024,hate_crimes_all_motives,63,Interior crime statistics portal
+08,Castilla-La Mancha,2024,victims_sex_trafficking,10,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2024,victims_sexual_exploitation,20,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2024,victims_labour_trafficking,10,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2024,victims_labour_exploitation,58,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2024,victims_forced_marriage,2,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2025,hate_crimes_sogi,22,Interior crime statistics portal
+08,Castilla-La Mancha,2025,hate_crimes_all_motives,105,Interior crime statistics portal
+08,Castilla-La Mancha,2025,victims_sex_trafficking,8,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2025,victims_sexual_exploitation,5,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2025,victims_labour_trafficking,204,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2025,victims_labour_exploitation,77,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+08,Castilla-La Mancha,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+09,Cataluña,2025,population,8124126,"INE ECP table 56943, 1 Jan 2025"
+09,Cataluña,2021,hate_crimes_sogi,101,Interior crime statistics portal
+09,Cataluña,2021,hate_crimes_all_motives,285,Interior crime statistics portal
+09,Cataluña,2021,victims_sex_trafficking,15,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2021,victims_sexual_exploitation,53,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2021,victims_labour_trafficking,6,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2021,victims_labour_exploitation,79,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2022,hate_crimes_sogi,88,Interior crime statistics portal
+09,Cataluña,2022,hate_crimes_all_motives,253,Interior crime statistics portal
+09,Cataluña,2022,victims_sex_trafficking,10,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2022,victims_sexual_exploitation,146,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2022,victims_labour_trafficking,2,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2022,victims_labour_exploitation,72,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2023,hate_crimes_sogi,111,Interior crime statistics portal
+09,Cataluña,2023,hate_crimes_all_motives,308,Interior crime statistics portal
+09,Cataluña,2023,victims_sex_trafficking,21,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2023,victims_sexual_exploitation,88,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2023,victims_labour_trafficking,2,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2023,victims_labour_exploitation,76,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2023,victims_forced_marriage,2,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2023,victims_forced_criminality,6,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2024,hate_crimes_sogi,116,Interior crime statistics portal
+09,Cataluña,2024,hate_crimes_all_motives,291,Interior crime statistics portal
+09,Cataluña,2024,victims_sex_trafficking,22,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2024,victims_sexual_exploitation,46,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2024,victims_labour_trafficking,66,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2024,victims_labour_exploitation,90,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2024,victims_forced_criminality,3,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2025,hate_crimes_sogi,100,Interior crime statistics portal
+09,Cataluña,2025,hate_crimes_all_motives,312,Interior crime statistics portal
+09,Cataluña,2025,victims_sex_trafficking,15,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2025,victims_sexual_exploitation,39,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2025,victims_labour_trafficking,27,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2025,victims_labour_exploitation,117,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2025,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2025,victims_forced_criminality,6,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2025,victims_forced_begging,1,CITCO Balance 2021-2025 (typed)
+09,Cataluña,2026,ngos_in_directory,2,"Own NGO directory, Dec 2026"
+10,Comunitat Valenciana,2025,population,5425182,"INE ECP table 56943, 1 Jan 2025"
+10,Comunitat Valenciana,2021,hate_crimes_sogi,53,Interior crime statistics portal
+10,Comunitat Valenciana,2021,hate_crimes_all_motives,194,Interior crime statistics portal
+10,Comunitat Valenciana,2021,victims_sex_trafficking,8,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2021,victims_sexual_exploitation,4,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2021,victims_labour_trafficking,2,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2021,victims_labour_exploitation,20,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2022,hate_crimes_sogi,55,Interior crime statistics portal
+10,Comunitat Valenciana,2022,hate_crimes_all_motives,188,Interior crime statistics portal
+10,Comunitat Valenciana,2022,victims_sex_trafficking,20,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2022,victims_sexual_exploitation,53,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2022,victims_labour_trafficking,4,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2022,victims_labour_exploitation,59,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2022,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2023,hate_crimes_sogi,70,Interior crime statistics portal
+10,Comunitat Valenciana,2023,hate_crimes_all_motives,251,Interior crime statistics portal
+10,Comunitat Valenciana,2023,victims_sex_trafficking,47,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2023,victims_sexual_exploitation,51,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2023,victims_labour_trafficking,35,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2023,victims_labour_exploitation,107,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2024,hate_crimes_sogi,59,Interior crime statistics portal
+10,Comunitat Valenciana,2024,hate_crimes_all_motives,254,Interior crime statistics portal
+10,Comunitat Valenciana,2024,victims_sex_trafficking,46,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2024,victims_sexual_exploitation,83,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2024,victims_labour_trafficking,35,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2024,victims_labour_exploitation,64,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2024,victims_forced_marriage,2,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2025,hate_crimes_sogi,78,Interior crime statistics portal
+10,Comunitat Valenciana,2025,hate_crimes_all_motives,308,Interior crime statistics portal
+10,Comunitat Valenciana,2025,victims_sex_trafficking,86,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2025,victims_sexual_exploitation,156,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2025,victims_labour_trafficking,6,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2025,victims_labour_exploitation,91,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2025,victims_forced_criminality,1,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+10,Comunitat Valenciana,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+11,Extremadura,2025,population,1053345,"INE ECP table 56943, 1 Jan 2025"
+11,Extremadura,2021,hate_crimes_sogi,5,Interior crime statistics portal
+11,Extremadura,2021,hate_crimes_all_motives,17,Interior crime statistics portal
+11,Extremadura,2021,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2021,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2021,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2022,hate_crimes_sogi,5,Interior crime statistics portal
+11,Extremadura,2022,hate_crimes_all_motives,21,Interior crime statistics portal
+11,Extremadura,2022,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2022,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2022,victims_labour_exploitation,4,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2023,hate_crimes_sogi,3,Interior crime statistics portal
+11,Extremadura,2023,hate_crimes_all_motives,21,Interior crime statistics portal
+11,Extremadura,2023,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2023,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2023,victims_labour_exploitation,5,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2024,hate_crimes_sogi,8,Interior crime statistics portal
+11,Extremadura,2024,hate_crimes_all_motives,22,Interior crime statistics portal
+11,Extremadura,2024,victims_sex_trafficking,8,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2024,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2024,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2024,victims_labour_exploitation,13,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2025,hate_crimes_sogi,12,Interior crime statistics portal
+11,Extremadura,2025,hate_crimes_all_motives,49,Interior crime statistics portal
+11,Extremadura,2025,victims_sex_trafficking,7,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2025,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2025,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2025,victims_labour_exploitation,8,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+11,Extremadura,2026,ngos_in_directory,2,"Own NGO directory, Dec 2026"
+12,Galicia,2025,population,2714741,"INE ECP table 56943, 1 Jan 2025"
+12,Galicia,2021,hate_crimes_sogi,23,Interior crime statistics portal
+12,Galicia,2021,hate_crimes_all_motives,73,Interior crime statistics portal
+12,Galicia,2021,victims_sex_trafficking,3,CITCO Balance 2021-2025 (typed)
+12,Galicia,2021,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+12,Galicia,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2021,victims_labour_exploitation,27,CITCO Balance 2021-2025 (typed)
+12,Galicia,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2022,hate_crimes_sogi,11,Interior crime statistics portal
+12,Galicia,2022,hate_crimes_all_motives,85,Interior crime statistics portal
+12,Galicia,2022,victims_sex_trafficking,9,CITCO Balance 2021-2025 (typed)
+12,Galicia,2022,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+12,Galicia,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2022,victims_labour_exploitation,2,CITCO Balance 2021-2025 (typed)
+12,Galicia,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2023,hate_crimes_sogi,24,Interior crime statistics portal
+12,Galicia,2023,hate_crimes_all_motives,123,Interior crime statistics portal
+12,Galicia,2023,victims_sex_trafficking,19,CITCO Balance 2021-2025 (typed)
+12,Galicia,2023,victims_sexual_exploitation,26,CITCO Balance 2021-2025 (typed)
+12,Galicia,2023,victims_labour_trafficking,27,CITCO Balance 2021-2025 (typed)
+12,Galicia,2023,victims_labour_exploitation,31,CITCO Balance 2021-2025 (typed)
+12,Galicia,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2024,hate_crimes_sogi,18,Interior crime statistics portal
+12,Galicia,2024,hate_crimes_all_motives,77,Interior crime statistics portal
+12,Galicia,2024,victims_sex_trafficking,2,CITCO Balance 2021-2025 (typed)
+12,Galicia,2024,victims_sexual_exploitation,8,CITCO Balance 2021-2025 (typed)
+12,Galicia,2024,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2024,victims_labour_exploitation,76,CITCO Balance 2021-2025 (typed)
+12,Galicia,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2025,hate_crimes_sogi,28,Interior crime statistics portal
+12,Galicia,2025,hate_crimes_all_motives,118,Interior crime statistics portal
+12,Galicia,2025,victims_sex_trafficking,9,CITCO Balance 2021-2025 (typed)
+12,Galicia,2025,victims_sexual_exploitation,6,CITCO Balance 2021-2025 (typed)
+12,Galicia,2025,victims_labour_trafficking,4,CITCO Balance 2021-2025 (typed)
+12,Galicia,2025,victims_labour_exploitation,4,CITCO Balance 2021-2025 (typed)
+12,Galicia,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+12,Galicia,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+13,Madrid,2025,population,7113886,"INE ECP table 56943, 1 Jan 2025"
+13,Madrid,2021,hate_crimes_sogi,75,Interior crime statistics portal
+13,Madrid,2021,hate_crimes_all_motives,333,Interior crime statistics portal
+13,Madrid,2021,victims_sex_trafficking,12,CITCO Balance 2021-2025 (typed)
+13,Madrid,2021,victims_sexual_exploitation,7,CITCO Balance 2021-2025 (typed)
+13,Madrid,2021,victims_labour_trafficking,5,CITCO Balance 2021-2025 (typed)
+13,Madrid,2021,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2021,victims_forced_marriage,1,CITCO Balance 2021-2025 (typed)
+13,Madrid,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2022,hate_crimes_sogi,51,Interior crime statistics portal
+13,Madrid,2022,hate_crimes_all_motives,237,Interior crime statistics portal
+13,Madrid,2022,victims_sex_trafficking,22,CITCO Balance 2021-2025 (typed)
+13,Madrid,2022,victims_sexual_exploitation,21,CITCO Balance 2021-2025 (typed)
+13,Madrid,2022,victims_labour_trafficking,3,CITCO Balance 2021-2025 (typed)
+13,Madrid,2022,victims_labour_exploitation,1,CITCO Balance 2021-2025 (typed)
+13,Madrid,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2023,hate_crimes_sogi,71,Interior crime statistics portal
+13,Madrid,2023,hate_crimes_all_motives,318,Interior crime statistics portal
+13,Madrid,2023,victims_sex_trafficking,29,CITCO Balance 2021-2025 (typed)
+13,Madrid,2023,victims_sexual_exploitation,17,CITCO Balance 2021-2025 (typed)
+13,Madrid,2023,victims_labour_trafficking,6,CITCO Balance 2021-2025 (typed)
+13,Madrid,2023,victims_labour_exploitation,2,CITCO Balance 2021-2025 (typed)
+13,Madrid,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2024,hate_crimes_sogi,64,Interior crime statistics portal
+13,Madrid,2024,hate_crimes_all_motives,272,Interior crime statistics portal
+13,Madrid,2024,victims_sex_trafficking,40,CITCO Balance 2021-2025 (typed)
+13,Madrid,2024,victims_sexual_exploitation,25,CITCO Balance 2021-2025 (typed)
+13,Madrid,2024,victims_labour_trafficking,4,CITCO Balance 2021-2025 (typed)
+13,Madrid,2024,victims_labour_exploitation,3,CITCO Balance 2021-2025 (typed)
+13,Madrid,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2025,hate_crimes_sogi,76,Interior crime statistics portal
+13,Madrid,2025,hate_crimes_all_motives,367,Interior crime statistics portal
+13,Madrid,2025,victims_sex_trafficking,46,CITCO Balance 2021-2025 (typed)
+13,Madrid,2025,victims_sexual_exploitation,29,CITCO Balance 2021-2025 (typed)
+13,Madrid,2025,victims_labour_trafficking,2,CITCO Balance 2021-2025 (typed)
+13,Madrid,2025,victims_labour_exploitation,2,CITCO Balance 2021-2025 (typed)
+13,Madrid,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2025,victims_forced_criminality,40,CITCO Balance 2021-2025 (typed)
+13,Madrid,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+13,Madrid,2026,ngos_in_directory,7,"Own NGO directory, Dec 2026"
+14,Murcia,2025,population,1586989,"INE ECP table 56943, 1 Jan 2025"
+14,Murcia,2021,hate_crimes_sogi,7,Interior crime statistics portal
+14,Murcia,2021,hate_crimes_all_motives,31,Interior crime statistics portal
+14,Murcia,2021,victims_sex_trafficking,15,CITCO Balance 2021-2025 (typed)
+14,Murcia,2021,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+14,Murcia,2021,victims_labour_trafficking,3,CITCO Balance 2021-2025 (typed)
+14,Murcia,2021,victims_labour_exploitation,67,CITCO Balance 2021-2025 (typed)
+14,Murcia,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2022,hate_crimes_sogi,10,Interior crime statistics portal
+14,Murcia,2022,hate_crimes_all_motives,24,Interior crime statistics portal
+14,Murcia,2022,victims_sex_trafficking,18,CITCO Balance 2021-2025 (typed)
+14,Murcia,2022,victims_sexual_exploitation,28,CITCO Balance 2021-2025 (typed)
+14,Murcia,2022,victims_labour_trafficking,27,CITCO Balance 2021-2025 (typed)
+14,Murcia,2022,victims_labour_exploitation,54,CITCO Balance 2021-2025 (typed)
+14,Murcia,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2023,hate_crimes_sogi,11,Interior crime statistics portal
+14,Murcia,2023,hate_crimes_all_motives,49,Interior crime statistics portal
+14,Murcia,2023,victims_sex_trafficking,22,CITCO Balance 2021-2025 (typed)
+14,Murcia,2023,victims_sexual_exploitation,37,CITCO Balance 2021-2025 (typed)
+14,Murcia,2023,victims_labour_trafficking,18,CITCO Balance 2021-2025 (typed)
+14,Murcia,2023,victims_labour_exploitation,59,CITCO Balance 2021-2025 (typed)
+14,Murcia,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2024,hate_crimes_sogi,15,Interior crime statistics portal
+14,Murcia,2024,hate_crimes_all_motives,48,Interior crime statistics portal
+14,Murcia,2024,victims_sex_trafficking,21,CITCO Balance 2021-2025 (typed)
+14,Murcia,2024,victims_sexual_exploitation,10,CITCO Balance 2021-2025 (typed)
+14,Murcia,2024,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2024,victims_labour_exploitation,73,CITCO Balance 2021-2025 (typed)
+14,Murcia,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2025,hate_crimes_sogi,25,Interior crime statistics portal
+14,Murcia,2025,hate_crimes_all_motives,72,Interior crime statistics portal
+14,Murcia,2025,victims_sex_trafficking,22,CITCO Balance 2021-2025 (typed)
+14,Murcia,2025,victims_sexual_exploitation,38,CITCO Balance 2021-2025 (typed)
+14,Murcia,2025,victims_labour_trafficking,1,CITCO Balance 2021-2025 (typed)
+14,Murcia,2025,victims_labour_exploitation,65,CITCO Balance 2021-2025 (typed)
+14,Murcia,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+14,Murcia,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+15,Navarra,2025,population,683854,"INE ECP table 56943, 1 Jan 2025"
+15,Navarra,2021,hate_crimes_sogi,4,Interior crime statistics portal
+15,Navarra,2021,hate_crimes_all_motives,45,Interior crime statistics portal
+15,Navarra,2021,victims_sex_trafficking,2,CITCO Balance 2021-2025 (typed)
+15,Navarra,2021,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2021,victims_labour_exploitation,2,CITCO Balance 2021-2025 (typed)
+15,Navarra,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2022,hate_crimes_sogi,8,Interior crime statistics portal
+15,Navarra,2022,hate_crimes_all_motives,82,Interior crime statistics portal
+15,Navarra,2022,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2022,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2022,victims_labour_trafficking,7,CITCO Balance 2021-2025 (typed)
+15,Navarra,2022,victims_labour_exploitation,1,CITCO Balance 2021-2025 (typed)
+15,Navarra,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2023,hate_crimes_sogi,6,Interior crime statistics portal
+15,Navarra,2023,hate_crimes_all_motives,95,Interior crime statistics portal
+15,Navarra,2023,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2023,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2023,victims_labour_trafficking,5,CITCO Balance 2021-2025 (typed)
+15,Navarra,2023,victims_labour_exploitation,6,CITCO Balance 2021-2025 (typed)
+15,Navarra,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2024,hate_crimes_sogi,14,Interior crime statistics portal
+15,Navarra,2024,hate_crimes_all_motives,95,Interior crime statistics portal
+15,Navarra,2024,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2024,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+15,Navarra,2024,victims_labour_trafficking,1,CITCO Balance 2021-2025 (typed)
+15,Navarra,2024,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2025,hate_crimes_sogi,13,Interior crime statistics portal
+15,Navarra,2025,hate_crimes_all_motives,107,Interior crime statistics portal
+15,Navarra,2025,victims_sex_trafficking,9,CITCO Balance 2021-2025 (typed)
+15,Navarra,2025,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+15,Navarra,2025,victims_labour_trafficking,3,CITCO Balance 2021-2025 (typed)
+15,Navarra,2025,victims_labour_exploitation,15,CITCO Balance 2021-2025 (typed)
+15,Navarra,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+15,Navarra,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+16,País Vasco,2025,population,2242343,"INE ECP table 56943, 1 Jan 2025"
+16,País Vasco,2021,hate_crimes_sogi,65,Interior crime statistics portal
+16,País Vasco,2021,hate_crimes_all_motives,264,Interior crime statistics portal
+16,País Vasco,2021,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2021,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2021,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2022,hate_crimes_sogi,88,Interior crime statistics portal
+16,País Vasco,2022,hate_crimes_all_motives,407,Interior crime statistics portal
+16,País Vasco,2022,victims_sex_trafficking,4,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2022,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2022,victims_labour_trafficking,1,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2022,victims_labour_exploitation,3,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2023,hate_crimes_sogi,37,Interior crime statistics portal
+16,País Vasco,2023,hate_crimes_all_motives,271,Interior crime statistics portal
+16,País Vasco,2023,victims_sex_trafficking,16,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2023,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2023,victims_labour_trafficking,17,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2023,victims_labour_exploitation,2,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2024,hate_crimes_sogi,54,Interior crime statistics portal
+16,País Vasco,2024,hate_crimes_all_motives,241,Interior crime statistics portal
+16,País Vasco,2024,victims_sex_trafficking,5,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2024,victims_sexual_exploitation,5,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2024,victims_labour_trafficking,13,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2024,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2025,hate_crimes_sogi,40,Interior crime statistics portal
+16,País Vasco,2025,hate_crimes_all_motives,194,Interior crime statistics portal
+16,País Vasco,2025,victims_sex_trafficking,1,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2025,victims_sexual_exploitation,5,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2025,victims_labour_trafficking,2,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2025,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2025,victims_forced_begging,1,CITCO Balance 2021-2025 (typed)
+16,País Vasco,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+17,La Rioja,2025,population,326803,"INE ECP table 56943, 1 Jan 2025"
+17,La Rioja,2021,hate_crimes_sogi,0,Interior crime statistics portal
+17,La Rioja,2021,hate_crimes_all_motives,11,Interior crime statistics portal
+17,La Rioja,2021,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2021,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2021,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2022,hate_crimes_sogi,0,Interior crime statistics portal
+17,La Rioja,2022,hate_crimes_all_motives,6,Interior crime statistics portal
+17,La Rioja,2022,victims_sex_trafficking,1,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2022,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2022,victims_labour_exploitation,5,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2023,hate_crimes_sogi,2,Interior crime statistics portal
+17,La Rioja,2023,hate_crimes_all_motives,17,Interior crime statistics portal
+17,La Rioja,2023,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2023,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2023,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2024,hate_crimes_sogi,5,Interior crime statistics portal
+17,La Rioja,2024,hate_crimes_all_motives,13,Interior crime statistics portal
+17,La Rioja,2024,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2024,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2024,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2024,victims_labour_exploitation,25,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2025,hate_crimes_sogi,3,Interior crime statistics portal
+17,La Rioja,2025,hate_crimes_all_motives,14,Interior crime statistics portal
+17,La Rioja,2025,victims_sex_trafficking,1,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2025,victims_sexual_exploitation,2,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2025,victims_labour_trafficking,27,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2025,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+17,La Rioja,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"
+18,Ceuta,2025,population,83567,"INE ECP table 56943, 1 Jan 2025"
+18,Ceuta,2021,hate_crimes_sogi,0,Interior crime statistics portal
+18,Ceuta,2021,hate_crimes_all_motives,2,Interior crime statistics portal
+18,Ceuta,2021,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2021,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2021,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2022,hate_crimes_sogi,0,Interior crime statistics portal
+18,Ceuta,2022,hate_crimes_all_motives,1,Interior crime statistics portal
+18,Ceuta,2022,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2022,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2022,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2022,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2022,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2023,hate_crimes_sogi,1,Interior crime statistics portal
+18,Ceuta,2023,hate_crimes_all_motives,3,Interior crime statistics portal
+18,Ceuta,2023,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2023,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2023,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2024,hate_crimes_sogi,1,Interior crime statistics portal
+18,Ceuta,2024,hate_crimes_all_motives,7,Interior crime statistics portal
+18,Ceuta,2024,victims_sex_trafficking,7,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2024,victims_sexual_exploitation,3,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2024,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2024,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2025,hate_crimes_sogi,0,Interior crime statistics portal
+18,Ceuta,2025,hate_crimes_all_motives,9,Interior crime statistics portal
+18,Ceuta,2025,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2025,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2025,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2025,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2025,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+18,Ceuta,2026,ngos_in_directory,0,"Own NGO directory, Dec 2026"
+19,Melilla,2025,population,87067,"INE ECP table 56943, 1 Jan 2025"
+19,Melilla,2021,hate_crimes_sogi,2,Interior crime statistics portal
+19,Melilla,2021,hate_crimes_all_motives,3,Interior crime statistics portal
+19,Melilla,2021,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2021,victims_sexual_exploitation,3,CITCO Balance 2021-2025 (typed)
+19,Melilla,2021,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2021,victims_labour_exploitation,1,CITCO Balance 2021-2025 (typed)
+19,Melilla,2021,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2021,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2021,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2022,hate_crimes_sogi,1,Interior crime statistics portal
+19,Melilla,2022,hate_crimes_all_motives,2,Interior crime statistics portal
+19,Melilla,2022,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2022,victims_sexual_exploitation,1,CITCO Balance 2021-2025 (typed)
+19,Melilla,2022,victims_labour_trafficking,1,CITCO Balance 2021-2025 (typed)
+19,Melilla,2022,victims_labour_exploitation,13,CITCO Balance 2021-2025 (typed)
+19,Melilla,2022,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2022,victims_forced_criminality,7,CITCO Balance 2021-2025 (typed)
+19,Melilla,2022,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2023,hate_crimes_sogi,2,Interior crime statistics portal
+19,Melilla,2023,hate_crimes_all_motives,9,Interior crime statistics portal
+19,Melilla,2023,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2023,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2023,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2023,victims_labour_exploitation,17,CITCO Balance 2021-2025 (typed)
+19,Melilla,2023,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2023,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2023,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2024,hate_crimes_sogi,1,Interior crime statistics portal
+19,Melilla,2024,hate_crimes_all_motives,7,Interior crime statistics portal
+19,Melilla,2024,victims_sex_trafficking,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2024,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2024,victims_labour_trafficking,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2024,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2024,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2024,victims_forced_criminality,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2024,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2025,hate_crimes_sogi,6,Interior crime statistics portal
+19,Melilla,2025,hate_crimes_all_motives,19,Interior crime statistics portal
+19,Melilla,2025,victims_sex_trafficking,1,CITCO Balance 2021-2025 (typed)
+19,Melilla,2025,victims_sexual_exploitation,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2025,victims_labour_trafficking,2,CITCO Balance 2021-2025 (typed)
+19,Melilla,2025,victims_labour_exploitation,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2025,victims_forced_marriage,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2025,victims_forced_criminality,5,CITCO Balance 2021-2025 (typed)
+19,Melilla,2025,victims_forced_begging,0,CITCO Balance 2021-2025 (typed)
+19,Melilla,2026,ngos_in_directory,1,"Own NGO directory, Dec 2026"

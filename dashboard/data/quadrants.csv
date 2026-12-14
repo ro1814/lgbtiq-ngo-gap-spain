@@ -1,0 +1,18 @@
+risk_level,coverage_level,quadrant,n_regions,regions_by_risk
+High risk,Low coverage,"Priority: high risk, low coverage",6,"Comunitat Valenciana
+País Vasco
+Andalucía
+Cataluña
+Canarias
+Castilla y León"
+High risk,Higher coverage,"High risk, higher coverage",3,"Murcia
+Asturias
+Navarra"
+Lower risk,Low coverage,"Lower risk, low coverage",2,"Castilla-La Mancha
+Galicia"
+Lower risk,Higher coverage,"Lower risk, higher coverage",6,"Madrid
+Illes Balears
+Cantabria
+Aragón
+Extremadura
+La Rioja"

@@ -1,0 +1,666 @@
+ine_code,region,year,purpose,victims,report_page
+01,Andalucía,2021,sex_trafficking,27,p. 7
+01,Andalucía,2022,sex_trafficking,26,p. 7
+01,Andalucía,2023,sex_trafficking,89,p. 7
+01,Andalucía,2024,sex_trafficking,31,p. 7
+01,Andalucía,2025,sex_trafficking,69,p. 7
+02,Aragón,2021,sex_trafficking,3,p. 7
+02,Aragón,2022,sex_trafficking,7,p. 7
+02,Aragón,2023,sex_trafficking,1,p. 7
+02,Aragón,2024,sex_trafficking,7,p. 7
+02,Aragón,2025,sex_trafficking,5,p. 7
+03,Asturias,2021,sex_trafficking,12,p. 7
+03,Asturias,2022,sex_trafficking,0,p. 7
+03,Asturias,2023,sex_trafficking,3,p. 7
+03,Asturias,2024,sex_trafficking,0,p. 7
+03,Asturias,2025,sex_trafficking,4,p. 7
+04,Illes Balears,2021,sex_trafficking,12,p. 7
+04,Illes Balears,2022,sex_trafficking,1,p. 7
+04,Illes Balears,2023,sex_trafficking,3,p. 7
+04,Illes Balears,2024,sex_trafficking,5,p. 7
+04,Illes Balears,2025,sex_trafficking,18,p. 7
+05,Canarias,2021,sex_trafficking,4,p. 7
+05,Canarias,2022,sex_trafficking,2,p. 7
+05,Canarias,2023,sex_trafficking,13,p. 7
+05,Canarias,2024,sex_trafficking,43,p. 7
+05,Canarias,2025,sex_trafficking,53,p. 7
+06,Cantabria,2021,sex_trafficking,2,p. 7
+06,Cantabria,2022,sex_trafficking,3,p. 7
+06,Cantabria,2023,sex_trafficking,0,p. 7
+06,Cantabria,2024,sex_trafficking,0,p. 7
+06,Cantabria,2025,sex_trafficking,1,p. 7
+07,Castilla y León,2021,sex_trafficking,17,p. 7
+07,Castilla y León,2022,sex_trafficking,9,p. 7
+07,Castilla y León,2023,sex_trafficking,25,p. 7
+07,Castilla y León,2024,sex_trafficking,10,p. 7
+07,Castilla y León,2025,sex_trafficking,19,p. 7
+08,Castilla-La Mancha,2021,sex_trafficking,4,p. 7
+08,Castilla-La Mancha,2022,sex_trafficking,3,p. 7
+08,Castilla-La Mancha,2023,sex_trafficking,6,p. 7
+08,Castilla-La Mancha,2024,sex_trafficking,10,p. 7
+08,Castilla-La Mancha,2025,sex_trafficking,8,p. 7
+09,Cataluña,2021,sex_trafficking,15,p. 7
+09,Cataluña,2022,sex_trafficking,10,p. 7
+09,Cataluña,2023,sex_trafficking,21,p. 7
+09,Cataluña,2024,sex_trafficking,22,p. 7
+09,Cataluña,2025,sex_trafficking,15,p. 7
+10,Comunitat Valenciana,2021,sex_trafficking,8,p. 7
+10,Comunitat Valenciana,2022,sex_trafficking,20,p. 7
+10,Comunitat Valenciana,2023,sex_trafficking,47,p. 7
+10,Comunitat Valenciana,2024,sex_trafficking,46,p. 7
+10,Comunitat Valenciana,2025,sex_trafficking,86,p. 7
+11,Extremadura,2021,sex_trafficking,0,p. 7
+11,Extremadura,2022,sex_trafficking,0,p. 7
+11,Extremadura,2023,sex_trafficking,0,p. 7
+11,Extremadura,2024,sex_trafficking,8,p. 7
+11,Extremadura,2025,sex_trafficking,7,p. 7
+12,Galicia,2021,sex_trafficking,3,p. 7
+12,Galicia,2022,sex_trafficking,9,p. 7
+12,Galicia,2023,sex_trafficking,19,p. 7
+12,Galicia,2024,sex_trafficking,2,p. 7
+12,Galicia,2025,sex_trafficking,9,p. 7
+13,Madrid,2021,sex_trafficking,12,p. 7
+13,Madrid,2022,sex_trafficking,22,p. 7
+13,Madrid,2023,sex_trafficking,29,p. 7
+13,Madrid,2024,sex_trafficking,40,p. 7
+13,Madrid,2025,sex_trafficking,46,p. 7
+14,Murcia,2021,sex_trafficking,15,p. 7
+14,Murcia,2022,sex_trafficking,18,p. 7
+14,Murcia,2023,sex_trafficking,22,p. 7
+14,Murcia,2024,sex_trafficking,21,p. 7
+14,Murcia,2025,sex_trafficking,22,p. 7
+15,Navarra,2021,sex_trafficking,2,p. 7
+15,Navarra,2022,sex_trafficking,0,p. 7
+15,Navarra,2023,sex_trafficking,0,p. 7
+15,Navarra,2024,sex_trafficking,0,p. 7
+15,Navarra,2025,sex_trafficking,9,p. 7
+16,País Vasco,2021,sex_trafficking,0,p. 7
+16,País Vasco,2022,sex_trafficking,4,p. 7
+16,País Vasco,2023,sex_trafficking,16,p. 7
+16,País Vasco,2024,sex_trafficking,5,p. 7
+16,País Vasco,2025,sex_trafficking,1,p. 7
+17,La Rioja,2021,sex_trafficking,0,p. 7
+17,La Rioja,2022,sex_trafficking,1,p. 7
+17,La Rioja,2023,sex_trafficking,0,p. 7
+17,La Rioja,2024,sex_trafficking,0,p. 7
+17,La Rioja,2025,sex_trafficking,1,p. 7
+18,Ceuta,2021,sex_trafficking,0,p. 7
+18,Ceuta,2022,sex_trafficking,0,p. 7
+18,Ceuta,2023,sex_trafficking,0,p. 7
+18,Ceuta,2024,sex_trafficking,7,p. 7
+18,Ceuta,2025,sex_trafficking,0,p. 7
+19,Melilla,2021,sex_trafficking,0,p. 7
+19,Melilla,2022,sex_trafficking,0,p. 7
+19,Melilla,2023,sex_trafficking,0,p. 7
+19,Melilla,2024,sex_trafficking,0,p. 7
+19,Melilla,2025,sex_trafficking,1,p. 7
+01,Andalucía,2021,sexual_exploitation,226,p. 13
+01,Andalucía,2022,sexual_exploitation,148,p. 13
+01,Andalucía,2023,sexual_exploitation,123,p. 13
+01,Andalucía,2024,sexual_exploitation,154,p. 13
+01,Andalucía,2025,sexual_exploitation,85,p. 13
+02,Aragón,2021,sexual_exploitation,7,p. 13
+02,Aragón,2022,sexual_exploitation,1,p. 13
+02,Aragón,2023,sexual_exploitation,1,p. 13
+02,Aragón,2024,sexual_exploitation,2,p. 13
+02,Aragón,2025,sexual_exploitation,7,p. 13
+03,Asturias,2021,sexual_exploitation,7,p. 13
+03,Asturias,2022,sexual_exploitation,4,p. 13
+03,Asturias,2023,sexual_exploitation,8,p. 13
+03,Asturias,2024,sexual_exploitation,8,p. 13
+03,Asturias,2025,sexual_exploitation,0,p. 13
+04,Illes Balears,2021,sexual_exploitation,0,p. 13
+04,Illes Balears,2022,sexual_exploitation,2,p. 13
+04,Illes Balears,2023,sexual_exploitation,2,p. 13
+04,Illes Balears,2024,sexual_exploitation,0,p. 13
+04,Illes Balears,2025,sexual_exploitation,8,p. 13
+05,Canarias,2021,sexual_exploitation,0,p. 13
+05,Canarias,2022,sexual_exploitation,2,p. 13
+05,Canarias,2023,sexual_exploitation,8,p. 13
+05,Canarias,2024,sexual_exploitation,4,p. 13
+05,Canarias,2025,sexual_exploitation,8,p. 13
+06,Cantabria,2021,sexual_exploitation,0,p. 13
+06,Cantabria,2022,sexual_exploitation,2,p. 13
+06,Cantabria,2023,sexual_exploitation,0,p. 13
+06,Cantabria,2024,sexual_exploitation,3,p. 13
+06,Cantabria,2025,sexual_exploitation,4,p. 13
+07,Castilla y León,2021,sexual_exploitation,34,p. 13
+07,Castilla y León,2022,sexual_exploitation,21,p. 13
+07,Castilla y León,2023,sexual_exploitation,5,p. 13
+07,Castilla y León,2024,sexual_exploitation,3,p. 13
+07,Castilla y León,2025,sexual_exploitation,3,p. 13
+08,Castilla-La Mancha,2021,sexual_exploitation,11,p. 13
+08,Castilla-La Mancha,2022,sexual_exploitation,4,p. 13
+08,Castilla-La Mancha,2023,sexual_exploitation,4,p. 13
+08,Castilla-La Mancha,2024,sexual_exploitation,20,p. 13
+08,Castilla-La Mancha,2025,sexual_exploitation,5,p. 13
+09,Cataluña,2021,sexual_exploitation,53,p. 13
+09,Cataluña,2022,sexual_exploitation,146,p. 13
+09,Cataluña,2023,sexual_exploitation,88,p. 13
+09,Cataluña,2024,sexual_exploitation,46,p. 13
+09,Cataluña,2025,sexual_exploitation,39,p. 13
+10,Comunitat Valenciana,2021,sexual_exploitation,4,p. 13
+10,Comunitat Valenciana,2022,sexual_exploitation,53,p. 13
+10,Comunitat Valenciana,2023,sexual_exploitation,51,p. 13
+10,Comunitat Valenciana,2024,sexual_exploitation,83,p. 13
+10,Comunitat Valenciana,2025,sexual_exploitation,156,p. 13
+11,Extremadura,2021,sexual_exploitation,0,p. 13
+11,Extremadura,2022,sexual_exploitation,0,p. 13
+11,Extremadura,2023,sexual_exploitation,1,p. 13
+11,Extremadura,2024,sexual_exploitation,1,p. 13
+11,Extremadura,2025,sexual_exploitation,1,p. 13
+12,Galicia,2021,sexual_exploitation,1,p. 13
+12,Galicia,2022,sexual_exploitation,2,p. 13
+12,Galicia,2023,sexual_exploitation,26,p. 13
+12,Galicia,2024,sexual_exploitation,8,p. 13
+12,Galicia,2025,sexual_exploitation,6,p. 13
+13,Madrid,2021,sexual_exploitation,7,p. 13
+13,Madrid,2022,sexual_exploitation,21,p. 13
+13,Madrid,2023,sexual_exploitation,17,p. 13
+13,Madrid,2024,sexual_exploitation,25,p. 13
+13,Madrid,2025,sexual_exploitation,29,p. 13
+14,Murcia,2021,sexual_exploitation,1,p. 13
+14,Murcia,2022,sexual_exploitation,28,p. 13
+14,Murcia,2023,sexual_exploitation,37,p. 13
+14,Murcia,2024,sexual_exploitation,10,p. 13
+14,Murcia,2025,sexual_exploitation,38,p. 13
+15,Navarra,2021,sexual_exploitation,0,p. 13
+15,Navarra,2022,sexual_exploitation,0,p. 13
+15,Navarra,2023,sexual_exploitation,0,p. 13
+15,Navarra,2024,sexual_exploitation,1,p. 13
+15,Navarra,2025,sexual_exploitation,2,p. 13
+16,País Vasco,2021,sexual_exploitation,0,p. 13
+16,País Vasco,2022,sexual_exploitation,0,p. 13
+16,País Vasco,2023,sexual_exploitation,0,p. 13
+16,País Vasco,2024,sexual_exploitation,5,p. 13
+16,País Vasco,2025,sexual_exploitation,5,p. 13
+17,La Rioja,2021,sexual_exploitation,1,p. 13
+17,La Rioja,2022,sexual_exploitation,0,p. 13
+17,La Rioja,2023,sexual_exploitation,0,p. 13
+17,La Rioja,2024,sexual_exploitation,0,p. 13
+17,La Rioja,2025,sexual_exploitation,2,p. 13
+18,Ceuta,2021,sexual_exploitation,0,p. 13
+18,Ceuta,2022,sexual_exploitation,0,p. 13
+18,Ceuta,2023,sexual_exploitation,0,p. 13
+18,Ceuta,2024,sexual_exploitation,3,p. 13
+18,Ceuta,2025,sexual_exploitation,0,p. 13
+19,Melilla,2021,sexual_exploitation,3,p. 13
+19,Melilla,2022,sexual_exploitation,1,p. 13
+19,Melilla,2023,sexual_exploitation,0,p. 13
+19,Melilla,2024,sexual_exploitation,0,p. 13
+19,Melilla,2025,sexual_exploitation,0,p. 13
+01,Andalucía,2021,labour_trafficking,28,p. 23
+01,Andalucía,2022,labour_trafficking,17,p. 23
+01,Andalucía,2023,labour_trafficking,40,p. 23
+01,Andalucía,2024,labour_trafficking,6,p. 23
+01,Andalucía,2025,labour_trafficking,41,p. 23
+02,Aragón,2021,labour_trafficking,5,p. 23
+02,Aragón,2022,labour_trafficking,0,p. 23
+02,Aragón,2023,labour_trafficking,4,p. 23
+02,Aragón,2024,labour_trafficking,41,p. 23
+02,Aragón,2025,labour_trafficking,43,p. 23
+03,Asturias,2021,labour_trafficking,0,p. 23
+03,Asturias,2022,labour_trafficking,0,p. 23
+03,Asturias,2023,labour_trafficking,0,p. 23
+03,Asturias,2024,labour_trafficking,8,p. 23
+03,Asturias,2025,labour_trafficking,1,p. 23
+04,Illes Balears,2021,labour_trafficking,0,p. 23
+04,Illes Balears,2022,labour_trafficking,0,p. 23
+04,Illes Balears,2023,labour_trafficking,0,p. 23
+04,Illes Balears,2024,labour_trafficking,10,p. 23
+04,Illes Balears,2025,labour_trafficking,12,p. 23
+05,Canarias,2021,labour_trafficking,1,p. 23
+05,Canarias,2022,labour_trafficking,0,p. 23
+05,Canarias,2023,labour_trafficking,0,p. 23
+05,Canarias,2024,labour_trafficking,6,p. 23
+05,Canarias,2025,labour_trafficking,0,p. 23
+06,Cantabria,2021,labour_trafficking,0,p. 23
+06,Cantabria,2022,labour_trafficking,0,p. 23
+06,Cantabria,2023,labour_trafficking,0,p. 23
+06,Cantabria,2024,labour_trafficking,0,p. 23
+06,Cantabria,2025,labour_trafficking,0,p. 23
+07,Castilla y León,2021,labour_trafficking,1,p. 23
+07,Castilla y León,2022,labour_trafficking,2,p. 23
+07,Castilla y León,2023,labour_trafficking,11,p. 23
+07,Castilla y León,2024,labour_trafficking,46,p. 23
+07,Castilla y León,2025,labour_trafficking,15,p. 23
+08,Castilla-La Mancha,2021,labour_trafficking,0,p. 23
+08,Castilla-La Mancha,2022,labour_trafficking,26,p. 23
+08,Castilla-La Mancha,2023,labour_trafficking,30,p. 23
+08,Castilla-La Mancha,2024,labour_trafficking,10,p. 23
+08,Castilla-La Mancha,2025,labour_trafficking,204,p. 23
+09,Cataluña,2021,labour_trafficking,6,p. 23
+09,Cataluña,2022,labour_trafficking,2,p. 23
+09,Cataluña,2023,labour_trafficking,2,p. 23
+09,Cataluña,2024,labour_trafficking,66,p. 23
+09,Cataluña,2025,labour_trafficking,27,p. 23
+10,Comunitat Valenciana,2021,labour_trafficking,2,p. 23
+10,Comunitat Valenciana,2022,labour_trafficking,4,p. 23
+10,Comunitat Valenciana,2023,labour_trafficking,35,p. 23
+10,Comunitat Valenciana,2024,labour_trafficking,35,p. 23
+10,Comunitat Valenciana,2025,labour_trafficking,6,p. 23
+11,Extremadura,2021,labour_trafficking,0,p. 23
+11,Extremadura,2022,labour_trafficking,0,p. 23
+11,Extremadura,2023,labour_trafficking,0,p. 23
+11,Extremadura,2024,labour_trafficking,0,p. 23
+11,Extremadura,2025,labour_trafficking,0,p. 23
+12,Galicia,2021,labour_trafficking,0,p. 23
+12,Galicia,2022,labour_trafficking,0,p. 23
+12,Galicia,2023,labour_trafficking,27,p. 23
+12,Galicia,2024,labour_trafficking,0,p. 23
+12,Galicia,2025,labour_trafficking,4,p. 23
+13,Madrid,2021,labour_trafficking,5,p. 23
+13,Madrid,2022,labour_trafficking,3,p. 23
+13,Madrid,2023,labour_trafficking,6,p. 23
+13,Madrid,2024,labour_trafficking,4,p. 23
+13,Madrid,2025,labour_trafficking,2,p. 23
+14,Murcia,2021,labour_trafficking,3,p. 23
+14,Murcia,2022,labour_trafficking,27,p. 23
+14,Murcia,2023,labour_trafficking,18,p. 23
+14,Murcia,2024,labour_trafficking,0,p. 23
+14,Murcia,2025,labour_trafficking,1,p. 23
+15,Navarra,2021,labour_trafficking,0,p. 23
+15,Navarra,2022,labour_trafficking,7,p. 23
+15,Navarra,2023,labour_trafficking,5,p. 23
+15,Navarra,2024,labour_trafficking,1,p. 23
+15,Navarra,2025,labour_trafficking,3,p. 23
+16,País Vasco,2021,labour_trafficking,0,p. 23
+16,País Vasco,2022,labour_trafficking,1,p. 23
+16,País Vasco,2023,labour_trafficking,17,p. 23
+16,País Vasco,2024,labour_trafficking,13,p. 23
+16,País Vasco,2025,labour_trafficking,2,p. 23
+17,La Rioja,2021,labour_trafficking,0,p. 23
+17,La Rioja,2022,labour_trafficking,0,p. 23
+17,La Rioja,2023,labour_trafficking,0,p. 23
+17,La Rioja,2024,labour_trafficking,0,p. 23
+17,La Rioja,2025,labour_trafficking,27,p. 23
+18,Ceuta,2021,labour_trafficking,0,p. 23
+18,Ceuta,2022,labour_trafficking,0,p. 23
+18,Ceuta,2023,labour_trafficking,0,p. 23
+18,Ceuta,2024,labour_trafficking,0,p. 23
+18,Ceuta,2025,labour_trafficking,0,p. 23
+19,Melilla,2021,labour_trafficking,0,p. 23
+19,Melilla,2022,labour_trafficking,1,p. 23
+19,Melilla,2023,labour_trafficking,0,p. 23
+19,Melilla,2024,labour_trafficking,0,p. 23
+19,Melilla,2025,labour_trafficking,2,p. 23
+01,Andalucía,2021,labour_exploitation,254,p. 29
+01,Andalucía,2022,labour_exploitation,141,p. 29
+01,Andalucía,2023,labour_exploitation,91,p. 29
+01,Andalucía,2024,labour_exploitation,157,p. 29
+01,Andalucía,2025,labour_exploitation,83,p. 29
+02,Aragón,2021,labour_exploitation,1,p. 29
+02,Aragón,2022,labour_exploitation,10,p. 29
+02,Aragón,2023,labour_exploitation,24,p. 29
+02,Aragón,2024,labour_exploitation,24,p. 29
+02,Aragón,2025,labour_exploitation,44,p. 29
+03,Asturias,2021,labour_exploitation,3,p. 29
+03,Asturias,2022,labour_exploitation,3,p. 29
+03,Asturias,2023,labour_exploitation,20,p. 29
+03,Asturias,2024,labour_exploitation,23,p. 29
+03,Asturias,2025,labour_exploitation,23,p. 29
+04,Illes Balears,2021,labour_exploitation,4,p. 29
+04,Illes Balears,2022,labour_exploitation,0,p. 29
+04,Illes Balears,2023,labour_exploitation,2,p. 29
+04,Illes Balears,2024,labour_exploitation,168,p. 29
+04,Illes Balears,2025,labour_exploitation,12,p. 29
+05,Canarias,2021,labour_exploitation,0,p. 29
+05,Canarias,2022,labour_exploitation,1,p. 29
+05,Canarias,2023,labour_exploitation,5,p. 29
+05,Canarias,2024,labour_exploitation,1,p. 29
+05,Canarias,2025,labour_exploitation,41,p. 29
+06,Cantabria,2021,labour_exploitation,2,p. 29
+06,Cantabria,2022,labour_exploitation,0,p. 29
+06,Cantabria,2023,labour_exploitation,6,p. 29
+06,Cantabria,2024,labour_exploitation,9,p. 29
+06,Cantabria,2025,labour_exploitation,0,p. 29
+07,Castilla y León,2021,labour_exploitation,25,p. 29
+07,Castilla y León,2022,labour_exploitation,50,p. 29
+07,Castilla y León,2023,labour_exploitation,64,p. 29
+07,Castilla y León,2024,labour_exploitation,121,p. 29
+07,Castilla y León,2025,labour_exploitation,36,p. 29
+08,Castilla-La Mancha,2021,labour_exploitation,29,p. 29
+08,Castilla-La Mancha,2022,labour_exploitation,97,p. 29
+08,Castilla-La Mancha,2023,labour_exploitation,95,p. 29
+08,Castilla-La Mancha,2024,labour_exploitation,58,p. 29
+08,Castilla-La Mancha,2025,labour_exploitation,77,p. 29
+09,Cataluña,2021,labour_exploitation,79,p. 29
+09,Cataluña,2022,labour_exploitation,72,p. 29
+09,Cataluña,2023,labour_exploitation,76,p. 29
+09,Cataluña,2024,labour_exploitation,90,p. 29
+09,Cataluña,2025,labour_exploitation,117,p. 29
+10,Comunitat Valenciana,2021,labour_exploitation,20,p. 29
+10,Comunitat Valenciana,2022,labour_exploitation,59,p. 29
+10,Comunitat Valenciana,2023,labour_exploitation,107,p. 29
+10,Comunitat Valenciana,2024,labour_exploitation,64,p. 29
+10,Comunitat Valenciana,2025,labour_exploitation,91,p. 29
+11,Extremadura,2021,labour_exploitation,0,p. 29
+11,Extremadura,2022,labour_exploitation,4,p. 29
+11,Extremadura,2023,labour_exploitation,5,p. 29
+11,Extremadura,2024,labour_exploitation,13,p. 29
+11,Extremadura,2025,labour_exploitation,8,p. 29
+12,Galicia,2021,labour_exploitation,27,p. 29
+12,Galicia,2022,labour_exploitation,2,p. 29
+12,Galicia,2023,labour_exploitation,31,p. 29
+12,Galicia,2024,labour_exploitation,76,p. 29
+12,Galicia,2025,labour_exploitation,4,p. 29
+13,Madrid,2021,labour_exploitation,0,p. 29
+13,Madrid,2022,labour_exploitation,1,p. 29
+13,Madrid,2023,labour_exploitation,2,p. 29
+13,Madrid,2024,labour_exploitation,3,p. 29
+13,Madrid,2025,labour_exploitation,2,p. 29
+14,Murcia,2021,labour_exploitation,67,p. 29
+14,Murcia,2022,labour_exploitation,54,p. 29
+14,Murcia,2023,labour_exploitation,59,p. 29
+14,Murcia,2024,labour_exploitation,73,p. 29
+14,Murcia,2025,labour_exploitation,65,p. 29
+15,Navarra,2021,labour_exploitation,2,p. 29
+15,Navarra,2022,labour_exploitation,1,p. 29
+15,Navarra,2023,labour_exploitation,6,p. 29
+15,Navarra,2024,labour_exploitation,0,p. 29
+15,Navarra,2025,labour_exploitation,15,p. 29
+16,País Vasco,2021,labour_exploitation,0,p. 29
+16,País Vasco,2022,labour_exploitation,3,p. 29
+16,País Vasco,2023,labour_exploitation,2,p. 29
+16,País Vasco,2024,labour_exploitation,0,p. 29
+16,País Vasco,2025,labour_exploitation,0,p. 29
+17,La Rioja,2021,labour_exploitation,0,p. 29
+17,La Rioja,2022,labour_exploitation,5,p. 29
+17,La Rioja,2023,labour_exploitation,0,p. 29
+17,La Rioja,2024,labour_exploitation,25,p. 29
+17,La Rioja,2025,labour_exploitation,0,p. 29
+18,Ceuta,2021,labour_exploitation,0,p. 29
+18,Ceuta,2022,labour_exploitation,0,p. 29
+18,Ceuta,2023,labour_exploitation,0,p. 29
+18,Ceuta,2024,labour_exploitation,0,p. 29
+18,Ceuta,2025,labour_exploitation,0,p. 29
+19,Melilla,2021,labour_exploitation,1,p. 29
+19,Melilla,2022,labour_exploitation,13,p. 29
+19,Melilla,2023,labour_exploitation,17,p. 29
+19,Melilla,2024,labour_exploitation,0,p. 29
+19,Melilla,2025,labour_exploitation,0,p. 29
+01,Andalucía,2021,forced_marriage,1,p. 34
+01,Andalucía,2022,forced_marriage,1,p. 34
+01,Andalucía,2023,forced_marriage,2,p. 34
+01,Andalucía,2024,forced_marriage,2,p. 34
+01,Andalucía,2025,forced_marriage,0,p. 34
+02,Aragón,2021,forced_marriage,0,p. 34
+02,Aragón,2022,forced_marriage,0,p. 34
+02,Aragón,2023,forced_marriage,1,p. 34
+02,Aragón,2024,forced_marriage,0,p. 34
+02,Aragón,2025,forced_marriage,0,p. 34
+03,Asturias,2021,forced_marriage,0,p. 34
+03,Asturias,2022,forced_marriage,0,p. 34
+03,Asturias,2023,forced_marriage,0,p. 34
+03,Asturias,2024,forced_marriage,1,p. 34
+03,Asturias,2025,forced_marriage,0,p. 34
+04,Illes Balears,2021,forced_marriage,0,p. 34
+04,Illes Balears,2022,forced_marriage,0,p. 34
+04,Illes Balears,2023,forced_marriage,0,p. 34
+04,Illes Balears,2024,forced_marriage,0,p. 34
+04,Illes Balears,2025,forced_marriage,0,p. 34
+05,Canarias,2021,forced_marriage,0,p. 34
+05,Canarias,2022,forced_marriage,0,p. 34
+05,Canarias,2023,forced_marriage,0,p. 34
+05,Canarias,2024,forced_marriage,1,p. 34
+05,Canarias,2025,forced_marriage,0,p. 34
+06,Cantabria,2021,forced_marriage,0,p. 34
+06,Cantabria,2022,forced_marriage,0,p. 34
+06,Cantabria,2023,forced_marriage,0,p. 34
+06,Cantabria,2024,forced_marriage,0,p. 34
+06,Cantabria,2025,forced_marriage,0,p. 34
+07,Castilla y León,2021,forced_marriage,0,p. 34
+07,Castilla y León,2022,forced_marriage,0,p. 34
+07,Castilla y León,2023,forced_marriage,0,p. 34
+07,Castilla y León,2024,forced_marriage,0,p. 34
+07,Castilla y León,2025,forced_marriage,0,p. 34
+08,Castilla-La Mancha,2021,forced_marriage,0,p. 34
+08,Castilla-La Mancha,2022,forced_marriage,0,p. 34
+08,Castilla-La Mancha,2023,forced_marriage,0,p. 34
+08,Castilla-La Mancha,2024,forced_marriage,2,p. 34
+08,Castilla-La Mancha,2025,forced_marriage,0,p. 34
+09,Cataluña,2021,forced_marriage,0,p. 34
+09,Cataluña,2022,forced_marriage,0,p. 34
+09,Cataluña,2023,forced_marriage,2,p. 34
+09,Cataluña,2024,forced_marriage,0,p. 34
+09,Cataluña,2025,forced_marriage,1,p. 34
+10,Comunitat Valenciana,2021,forced_marriage,0,p. 34
+10,Comunitat Valenciana,2022,forced_marriage,1,p. 34
+10,Comunitat Valenciana,2023,forced_marriage,0,p. 34
+10,Comunitat Valenciana,2024,forced_marriage,2,p. 34
+10,Comunitat Valenciana,2025,forced_marriage,0,p. 34
+11,Extremadura,2021,forced_marriage,0,p. 34
+11,Extremadura,2022,forced_marriage,0,p. 34
+11,Extremadura,2023,forced_marriage,0,p. 34
+11,Extremadura,2024,forced_marriage,0,p. 34
+11,Extremadura,2025,forced_marriage,0,p. 34
+12,Galicia,2021,forced_marriage,0,p. 34
+12,Galicia,2022,forced_marriage,0,p. 34
+12,Galicia,2023,forced_marriage,0,p. 34
+12,Galicia,2024,forced_marriage,0,p. 34
+12,Galicia,2025,forced_marriage,0,p. 34
+13,Madrid,2021,forced_marriage,1,p. 34
+13,Madrid,2022,forced_marriage,0,p. 34
+13,Madrid,2023,forced_marriage,0,p. 34
+13,Madrid,2024,forced_marriage,0,p. 34
+13,Madrid,2025,forced_marriage,0,p. 34
+14,Murcia,2021,forced_marriage,0,p. 34
+14,Murcia,2022,forced_marriage,0,p. 34
+14,Murcia,2023,forced_marriage,0,p. 34
+14,Murcia,2024,forced_marriage,0,p. 34
+14,Murcia,2025,forced_marriage,0,p. 34
+15,Navarra,2021,forced_marriage,0,p. 34
+15,Navarra,2022,forced_marriage,0,p. 34
+15,Navarra,2023,forced_marriage,0,p. 34
+15,Navarra,2024,forced_marriage,0,p. 34
+15,Navarra,2025,forced_marriage,0,p. 34
+16,País Vasco,2021,forced_marriage,0,p. 34
+16,País Vasco,2022,forced_marriage,0,p. 34
+16,País Vasco,2023,forced_marriage,0,p. 34
+16,País Vasco,2024,forced_marriage,0,p. 34
+16,País Vasco,2025,forced_marriage,0,p. 34
+17,La Rioja,2021,forced_marriage,0,p. 34
+17,La Rioja,2022,forced_marriage,0,p. 34
+17,La Rioja,2023,forced_marriage,0,p. 34
+17,La Rioja,2024,forced_marriage,0,p. 34
+17,La Rioja,2025,forced_marriage,0,p. 34
+18,Ceuta,2021,forced_marriage,0,p. 34
+18,Ceuta,2022,forced_marriage,0,p. 34
+18,Ceuta,2023,forced_marriage,0,p. 34
+18,Ceuta,2024,forced_marriage,0,p. 34
+18,Ceuta,2025,forced_marriage,0,p. 34
+19,Melilla,2021,forced_marriage,0,p. 34
+19,Melilla,2022,forced_marriage,0,p. 34
+19,Melilla,2023,forced_marriage,0,p. 34
+19,Melilla,2024,forced_marriage,0,p. 34
+19,Melilla,2025,forced_marriage,0,p. 34
+01,Andalucía,2021,forced_criminality,0,p. 38
+01,Andalucía,2022,forced_criminality,0,p. 38
+01,Andalucía,2023,forced_criminality,0,p. 38
+01,Andalucía,2024,forced_criminality,0,p. 38
+01,Andalucía,2025,forced_criminality,40,p. 38
+02,Aragón,2021,forced_criminality,0,p. 38
+02,Aragón,2022,forced_criminality,0,p. 38
+02,Aragón,2023,forced_criminality,0,p. 38
+02,Aragón,2024,forced_criminality,0,p. 38
+02,Aragón,2025,forced_criminality,0,p. 38
+03,Asturias,2021,forced_criminality,0,p. 38
+03,Asturias,2022,forced_criminality,0,p. 38
+03,Asturias,2023,forced_criminality,0,p. 38
+03,Asturias,2024,forced_criminality,0,p. 38
+03,Asturias,2025,forced_criminality,0,p. 38
+04,Illes Balears,2021,forced_criminality,0,p. 38
+04,Illes Balears,2022,forced_criminality,0,p. 38
+04,Illes Balears,2023,forced_criminality,0,p. 38
+04,Illes Balears,2024,forced_criminality,0,p. 38
+04,Illes Balears,2025,forced_criminality,0,p. 38
+05,Canarias,2021,forced_criminality,0,p. 38
+05,Canarias,2022,forced_criminality,0,p. 38
+05,Canarias,2023,forced_criminality,0,p. 38
+05,Canarias,2024,forced_criminality,0,p. 38
+05,Canarias,2025,forced_criminality,0,p. 38
+06,Cantabria,2021,forced_criminality,0,p. 38
+06,Cantabria,2022,forced_criminality,0,p. 38
+06,Cantabria,2023,forced_criminality,0,p. 38
+06,Cantabria,2024,forced_criminality,0,p. 38
+06,Cantabria,2025,forced_criminality,0,p. 38
+07,Castilla y León,2021,forced_criminality,0,p. 38
+07,Castilla y León,2022,forced_criminality,2,p. 38
+07,Castilla y León,2023,forced_criminality,0,p. 38
+07,Castilla y León,2024,forced_criminality,0,p. 38
+07,Castilla y León,2025,forced_criminality,0,p. 38
+08,Castilla-La Mancha,2021,forced_criminality,0,p. 38
+08,Castilla-La Mancha,2022,forced_criminality,0,p. 38
+08,Castilla-La Mancha,2023,forced_criminality,0,p. 38
+08,Castilla-La Mancha,2024,forced_criminality,0,p. 38
+08,Castilla-La Mancha,2025,forced_criminality,0,p. 38
+09,Cataluña,2021,forced_criminality,0,p. 38
+09,Cataluña,2022,forced_criminality,0,p. 38
+09,Cataluña,2023,forced_criminality,6,p. 38
+09,Cataluña,2024,forced_criminality,3,p. 38
+09,Cataluña,2025,forced_criminality,6,p. 38
+10,Comunitat Valenciana,2021,forced_criminality,0,p. 38
+10,Comunitat Valenciana,2022,forced_criminality,0,p. 38
+10,Comunitat Valenciana,2023,forced_criminality,0,p. 38
+10,Comunitat Valenciana,2024,forced_criminality,0,p. 38
+10,Comunitat Valenciana,2025,forced_criminality,1,p. 38
+11,Extremadura,2021,forced_criminality,0,p. 38
+11,Extremadura,2022,forced_criminality,0,p. 38
+11,Extremadura,2023,forced_criminality,0,p. 38
+11,Extremadura,2024,forced_criminality,0,p. 38
+11,Extremadura,2025,forced_criminality,0,p. 38
+12,Galicia,2021,forced_criminality,0,p. 38
+12,Galicia,2022,forced_criminality,0,p. 38
+12,Galicia,2023,forced_criminality,0,p. 38
+12,Galicia,2024,forced_criminality,0,p. 38
+12,Galicia,2025,forced_criminality,0,p. 38
+13,Madrid,2021,forced_criminality,0,p. 38
+13,Madrid,2022,forced_criminality,0,p. 38
+13,Madrid,2023,forced_criminality,0,p. 38
+13,Madrid,2024,forced_criminality,0,p. 38
+13,Madrid,2025,forced_criminality,40,p. 38
+14,Murcia,2021,forced_criminality,0,p. 38
+14,Murcia,2022,forced_criminality,0,p. 38
+14,Murcia,2023,forced_criminality,0,p. 38
+14,Murcia,2024,forced_criminality,0,p. 38
+14,Murcia,2025,forced_criminality,0,p. 38
+15,Navarra,2021,forced_criminality,0,p. 38
+15,Navarra,2022,forced_criminality,0,p. 38
+15,Navarra,2023,forced_criminality,0,p. 38
+15,Navarra,2024,forced_criminality,0,p. 38
+15,Navarra,2025,forced_criminality,0,p. 38
+16,País Vasco,2021,forced_criminality,0,p. 38
+16,País Vasco,2022,forced_criminality,0,p. 38
+16,País Vasco,2023,forced_criminality,0,p. 38
+16,País Vasco,2024,forced_criminality,0,p. 38
+16,País Vasco,2025,forced_criminality,0,p. 38
+17,La Rioja,2021,forced_criminality,0,p. 38
+17,La Rioja,2022,forced_criminality,0,p. 38
+17,La Rioja,2023,forced_criminality,0,p. 38
+17,La Rioja,2024,forced_criminality,0,p. 38
+17,La Rioja,2025,forced_criminality,0,p. 38
+18,Ceuta,2021,forced_criminality,0,p. 38
+18,Ceuta,2022,forced_criminality,0,p. 38
+18,Ceuta,2023,forced_criminality,0,p. 38
+18,Ceuta,2024,forced_criminality,0,p. 38
+18,Ceuta,2025,forced_criminality,0,p. 38
+19,Melilla,2021,forced_criminality,0,p. 38
+19,Melilla,2022,forced_criminality,7,p. 38
+19,Melilla,2023,forced_criminality,0,p. 38
+19,Melilla,2024,forced_criminality,0,p. 38
+19,Melilla,2025,forced_criminality,5,p. 38
+01,Andalucía,2021,forced_begging,0,p. 42
+01,Andalucía,2022,forced_begging,0,p. 42
+01,Andalucía,2023,forced_begging,1,p. 42
+01,Andalucía,2024,forced_begging,0,p. 42
+01,Andalucía,2025,forced_begging,0,p. 42
+02,Aragón,2021,forced_begging,0,p. 42
+02,Aragón,2022,forced_begging,0,p. 42
+02,Aragón,2023,forced_begging,0,p. 42
+02,Aragón,2024,forced_begging,0,p. 42
+02,Aragón,2025,forced_begging,0,p. 42
+03,Asturias,2021,forced_begging,0,p. 42
+03,Asturias,2022,forced_begging,0,p. 42
+03,Asturias,2023,forced_begging,0,p. 42
+03,Asturias,2024,forced_begging,0,p. 42
+03,Asturias,2025,forced_begging,0,p. 42
+04,Illes Balears,2021,forced_begging,0,p. 42
+04,Illes Balears,2022,forced_begging,0,p. 42
+04,Illes Balears,2023,forced_begging,0,p. 42
+04,Illes Balears,2024,forced_begging,0,p. 42
+04,Illes Balears,2025,forced_begging,0,p. 42
+05,Canarias,2021,forced_begging,0,p. 42
+05,Canarias,2022,forced_begging,0,p. 42
+05,Canarias,2023,forced_begging,0,p. 42
+05,Canarias,2024,forced_begging,0,p. 42
+05,Canarias,2025,forced_begging,0,p. 42
+06,Cantabria,2021,forced_begging,0,p. 42
+06,Cantabria,2022,forced_begging,0,p. 42
+06,Cantabria,2023,forced_begging,0,p. 42
+06,Cantabria,2024,forced_begging,0,p. 42
+06,Cantabria,2025,forced_begging,0,p. 42
+07,Castilla y León,2021,forced_begging,0,p. 42
+07,Castilla y León,2022,forced_begging,0,p. 42
+07,Castilla y León,2023,forced_begging,0,p. 42
+07,Castilla y León,2024,forced_begging,0,p. 42
+07,Castilla y León,2025,forced_begging,0,p. 42
+08,Castilla-La Mancha,2021,forced_begging,0,p. 42
+08,Castilla-La Mancha,2022,forced_begging,0,p. 42
+08,Castilla-La Mancha,2023,forced_begging,1,p. 42
+08,Castilla-La Mancha,2024,forced_begging,0,p. 42
+08,Castilla-La Mancha,2025,forced_begging,0,p. 42
+09,Cataluña,2021,forced_begging,0,p. 42
+09,Cataluña,2022,forced_begging,0,p. 42
+09,Cataluña,2023,forced_begging,0,p. 42
+09,Cataluña,2024,forced_begging,0,p. 42
+09,Cataluña,2025,forced_begging,1,p. 42
+10,Comunitat Valenciana,2021,forced_begging,0,p. 42
+10,Comunitat Valenciana,2022,forced_begging,0,p. 42
+10,Comunitat Valenciana,2023,forced_begging,0,p. 42
+10,Comunitat Valenciana,2024,forced_begging,0,p. 42
+10,Comunitat Valenciana,2025,forced_begging,0,p. 42
+11,Extremadura,2021,forced_begging,0,p. 42
+11,Extremadura,2022,forced_begging,0,p. 42
+11,Extremadura,2023,forced_begging,0,p. 42
+11,Extremadura,2024,forced_begging,0,p. 42
+11,Extremadura,2025,forced_begging,0,p. 42
+12,Galicia,2021,forced_begging,0,p. 42
+12,Galicia,2022,forced_begging,0,p. 42
+12,Galicia,2023,forced_begging,0,p. 42
+12,Galicia,2024,forced_begging,0,p. 42
+12,Galicia,2025,forced_begging,0,p. 42
+13,Madrid,2021,forced_begging,0,p. 42
+13,Madrid,2022,forced_begging,0,p. 42
+13,Madrid,2023,forced_begging,0,p. 42
+13,Madrid,2024,forced_begging,0,p. 42
+13,Madrid,2025,forced_begging,0,p. 42
+14,Murcia,2021,forced_begging,0,p. 42
+14,Murcia,2022,forced_begging,0,p. 42
+14,Murcia,2023,forced_begging,0,p. 42
+14,Murcia,2024,forced_begging,0,p. 42
+14,Murcia,2025,forced_begging,0,p. 42
+15,Navarra,2021,forced_begging,0,p. 42
+15,Navarra,2022,forced_begging,0,p. 42
+15,Navarra,2023,forced_begging,0,p. 42
+15,Navarra,2024,forced_begging,0,p. 42
+15,Navarra,2025,forced_begging,0,p. 42
+16,País Vasco,2021,forced_begging,0,p. 42
+16,País Vasco,2022,forced_begging,0,p. 42
+16,País Vasco,2023,forced_begging,0,p. 42
+16,País Vasco,2024,forced_begging,0,p. 42
+16,País Vasco,2025,forced_begging,1,p. 42
+17,La Rioja,2021,forced_begging,0,p. 42
+17,La Rioja,2022,forced_begging,0,p. 42
+17,La Rioja,2023,forced_begging,0,p. 42
+17,La Rioja,2024,forced_begging,0,p. 42
+17,La Rioja,2025,forced_begging,0,p. 42
+18,Ceuta,2021,forced_begging,0,p. 42
+18,Ceuta,2022,forced_begging,0,p. 42
+18,Ceuta,2023,forced_begging,0,p. 42
+18,Ceuta,2024,forced_begging,0,p. 42
+18,Ceuta,2025,forced_begging,0,p. 42
+19,Melilla,2021,forced_begging,0,p. 42
+19,Melilla,2022,forced_begging,0,p. 42
+19,Melilla,2023,forced_begging,0,p. 42
+19,Melilla,2024,forced_begging,0,p. 42
+19,Melilla,2025,forced_begging,0,p. 42

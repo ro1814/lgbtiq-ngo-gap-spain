@@ -1,0 +1,20 @@
+ine_code,region,population_2025,sogi_per_100k_avg_2021_2025,victims_relevant_per_100k_avg_2021_2025,ngos_in_directory,ngos_per_million,ngos_focus_exploitation,ngos_focus_addiction,risk_index,risk_rank,quadrant,risk_index_2025_only,quadrant_2025_only,risk_index_all_purposes,quadrant_all_purposes,runs_in_priority_of_3
+01,Andalucía,8676713,0.86,2.35,2,0.23,1,1,0.497,4,"Priority: high risk, low coverage",0.29,"Priority: high risk, low coverage",0.342,"Priority: high risk, low coverage",3
+02,Aragón,1364621,0.95,0.6,1,0.73,1,1,0.15,13,"Lower risk, higher coverage",0.199,"Lower risk, higher coverage",0.301,"High risk, higher coverage",0
+03,Asturias,1015128,1.0,0.91,1,0.99,0,0,0.229,8,"High risk, higher coverage",0.225,"Lower risk, higher coverage",0.241,"Lower risk, higher coverage",0
+04,Illes Balears,1249844,0.85,0.82,1,0.8,0,0,0.171,11,"Lower risk, higher coverage",0.612,"High risk, higher coverage",0.324,"High risk, higher coverage",0
+05,Canarias,2258866,1.07,1.21,1,0.44,0,0,0.31,6,"Priority: high risk, low coverage",0.461,"Priority: high risk, low coverage",0.198,"Lower risk, low coverage",2
+06,Cantabria,593623,1.08,0.51,1,1.68,1,0,0.165,12,"Lower risk, higher coverage",0.465,"High risk, higher coverage",0.153,"Lower risk, higher coverage",0
+07,Castilla y León,2401221,0.82,1.23,1,0.42,0,0,0.25,7,"Priority: high risk, low coverage",0.077,"Lower risk, low coverage",0.33,"Priority: high risk, low coverage",2
+08,Castilla-La Mancha,2126378,0.72,0.71,1,0.47,0,0,0.113,14,"Lower risk, low coverage",0.134,"Lower risk, low coverage",0.477,"Priority: high risk, low coverage",1
+09,Cataluña,8124126,1.27,1.16,2,0.25,2,2,0.352,5,"Priority: high risk, low coverage",0.243,"Lower risk, low coverage",0.309,"Priority: high risk, low coverage",2
+10,Comunitat Valenciana,5425182,1.16,2.05,1,0.18,1,1,0.512,2,"Priority: high risk, low coverage",0.785,"Priority: high risk, low coverage",0.366,"Priority: high risk, low coverage",3
+11,Extremadura,1053345,0.63,0.34,2,1.9,0,0,0.012,16,"Lower risk, higher coverage",0.203,"Lower risk, higher coverage",0.023,"Lower risk, higher coverage",0
+12,Galicia,2714741,0.77,0.63,1,0.37,0,0,0.109,15,"Lower risk, low coverage",0.127,"Lower risk, low coverage",0.134,"Lower risk, low coverage",0
+13,Madrid,7113886,0.95,0.81,7,0.98,1,2,0.194,10,"Lower risk, higher coverage",0.272,"High risk, higher coverage",0.105,"Lower risk, higher coverage",0
+14,Murcia,1586989,0.86,2.67,1,0.63,1,0,0.565,1,"High risk, higher coverage",0.767,"High risk, higher coverage",0.565,"High risk, higher coverage",0
+15,Navarra,683854,1.32,0.41,1,1.46,0,0,0.206,9,"High risk, higher coverage",0.659,"High risk, higher coverage",0.254,"Lower risk, higher coverage",0
+16,País Vasco,2242343,2.53,0.32,1,0.45,0,0,0.502,3,"Priority: high risk, low coverage",0.444,"Priority: high risk, low coverage",0.5,"Priority: high risk, low coverage",3
+17,La Rioja,326803,0.61,0.31,1,3.06,0,0,0.0,17,"Lower risk, higher coverage",0.119,"Lower risk, higher coverage",0.235,"Lower risk, higher coverage",0
+18,Ceuta,83567,0.48,2.39,0,0.0,0,0,,,"Not rated: population under 100,000",,"Not rated: population under 100,000",,"Not rated: population under 100,000",
+19,Melilla,87067,2.76,3.91,1,11.49,0,0,,,"Not rated: population under 100,000",,"Not rated: population under 100,000",,"Not rated: population under 100,000",

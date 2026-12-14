@@ -1,0 +1,20 @@
+ine_code,region,region_es,region_en,iso_3166_2,country,population_2025,sogi_per_100k,exploitation_victims_per_100k,ngos,ngos_per_million,ngos_exploitation,ngos_addiction,risk_index,risk_rank,quadrant,runs_in_priority_of_3,priority_group,risk_level,coverage_level,rated_in_index,label_on_chart,risk_median,coverage_median
+01,Andalucía,Andalucía,Andalusia,ES-AN,Spain,8676713,0.86,2.35,2,0.23,1,1,0.497,4,"Priority: high risk, low coverage",3,Priority in all 3 runs,High risk,Low coverage,1,1,0.206,0.63
+02,Aragón,Aragón,Aragon,ES-AR,Spain,1364621,0.95,0.6,1,0.73,1,1,0.15,13,"Lower risk, higher coverage",0,Other regions,Lower risk,Higher coverage,1,0,0.206,0.63
+03,Asturias,Principado de Asturias,Asturias,ES-AS,Spain,1015128,1.0,0.91,1,0.99,0,0,0.229,8,"High risk, higher coverage",0,Other regions,High risk,Higher coverage,1,0,0.206,0.63
+04,Illes Balears,Illes Balears,Balearic Islands,ES-IB,Spain,1249844,0.85,0.82,1,0.8,0,0,0.171,11,"Lower risk, higher coverage",0,Other regions,Lower risk,Higher coverage,1,0,0.206,0.63
+05,Canarias,Canarias,Canary Islands,ES-CN,Spain,2258866,1.07,1.21,1,0.44,0,0,0.31,6,"Priority: high risk, low coverage",2,Priority in 2 of 3 runs,High risk,Low coverage,1,1,0.206,0.63
+06,Cantabria,Cantabria,Cantabria,ES-CB,Spain,593623,1.08,0.51,1,1.68,1,0,0.165,12,"Lower risk, higher coverage",0,Other regions,Lower risk,Higher coverage,1,0,0.206,0.63
+07,Castilla y León,Castilla y León,Castile and León,ES-CL,Spain,2401221,0.82,1.23,1,0.42,0,0,0.25,7,"Priority: high risk, low coverage",2,Priority in 2 of 3 runs,High risk,Low coverage,1,1,0.206,0.63
+08,Castilla-La Mancha,Castilla-La Mancha,Castile-La Mancha,ES-CM,Spain,2126378,0.72,0.71,1,0.47,0,0,0.113,14,"Lower risk, low coverage",1,Other regions,Lower risk,Low coverage,1,0,0.206,0.63
+09,Cataluña,Cataluña,Catalonia,ES-CT,Spain,8124126,1.27,1.16,2,0.25,2,2,0.352,5,"Priority: high risk, low coverage",2,Priority in 2 of 3 runs,High risk,Low coverage,1,1,0.206,0.63
+10,Comunitat Valenciana,Comunitat Valenciana,Valencian Community,ES-VC,Spain,5425182,1.16,2.05,1,0.18,1,1,0.512,2,"Priority: high risk, low coverage",3,Priority in all 3 runs,High risk,Low coverage,1,1,0.206,0.63
+11,Extremadura,Extremadura,Extremadura,ES-EX,Spain,1053345,0.63,0.34,2,1.9,0,0,0.012,16,"Lower risk, higher coverage",0,Other regions,Lower risk,Higher coverage,1,0,0.206,0.63
+12,Galicia,Galicia,Galicia,ES-GA,Spain,2714741,0.77,0.63,1,0.37,0,0,0.109,15,"Lower risk, low coverage",0,Other regions,Lower risk,Low coverage,1,0,0.206,0.63
+13,Madrid,Comunidad de Madrid,Community of Madrid,ES-MD,Spain,7113886,0.95,0.81,7,0.98,1,2,0.194,10,"Lower risk, higher coverage",0,Other regions,Lower risk,Higher coverage,1,0,0.206,0.63
+14,Murcia,Región de Murcia,Region of Murcia,ES-MC,Spain,1586989,0.86,2.67,1,0.63,1,0,0.565,1,"High risk, higher coverage",0,Other regions,High risk,Higher coverage,1,1,0.206,0.63
+15,Navarra,Comunidad Foral de Navarra,Navarre,ES-NC,Spain,683854,1.32,0.41,1,1.46,0,0,0.206,9,"High risk, higher coverage",0,Other regions,High risk,Higher coverage,1,0,0.206,0.63
+16,País Vasco,País Vasco,Basque Country,ES-PV,Spain,2242343,2.53,0.32,1,0.45,0,0,0.502,3,"Priority: high risk, low coverage",3,Priority in all 3 runs,High risk,Low coverage,1,1,0.206,0.63
+17,La Rioja,La Rioja,La Rioja,ES-RI,Spain,326803,0.61,0.31,1,3.06,0,0,0.0,17,"Lower risk, higher coverage",0,Other regions,Lower risk,Higher coverage,1,0,0.206,0.63
+18,Ceuta,Ceuta,Ceuta,ES-CE,Spain,83567,0.48,2.39,0,0.0,0,0,,,"Not rated: population under 100,000",,Not rated,,,0,0,0.206,0.63
+19,Melilla,Melilla,Melilla,ES-ML,Spain,87067,2.76,3.91,1,11.49,0,0,,,"Not rated: population under 100,000",,Not rated,,,0,0,0.206,0.63
