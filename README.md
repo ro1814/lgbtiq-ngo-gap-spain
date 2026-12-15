@@ -45,7 +45,7 @@ All public sources are reliable, original, current (2023–2025) and cited (ROCC
 
 ## 3. Process
 
-One Python script ([`scripts/process.py`](scripts/process.py), standard library only) turns [`data/raw/`](data/raw/) into the clean tables in [`data/clean/`](data/clean/). It runs 31 checks and stops if any fails; all pass. Every step is logged in [`CHANGELOG.md`](CHANGELOG.md) with row counts.
+One Python script ([`scripts/process.py`](scripts/process.py), standard library only) turns [`data/raw/`](data/raw/) into the clean tables in [`data/clean/`](data/clean/). It runs 25 checks and stops if any fails; all pass. It also records 6 informational notes. Every step is logged in [`CHANGELOG.md`](CHANGELOG.md) with row counts.
 
 **Join key:** autonomous community, as its two-digit INE code, plus year.
 
@@ -76,7 +76,7 @@ The core of the analysis is a risk index for each region set against its NGO cov
 **Findings, by guiding question:**
 
 1. **SOGI hate crimes.** The Basque Country has the highest rate of the 17 regions, 2.53 per 100,000 a year against an average of 1.06. Nationally, SOGI hate crimes rose from 477 in 2021 to 591 in 2025 (+24%), a quarter of all hate crimes recorded in 2025.
-2. **Exploitation trend.** Victims of sex trafficking, sexual exploitation and forced criminality went from 491 in 2021 to 863 in 2025. Forced criminality jumped from 3 to 92; 67 of them were adult women and 61 were Ukrainian nationals, which points to a few large operations rather than drug dealing.
+2. **Exploitation trend.** Victims of sex trafficking, sexual exploitation and forced criminality went from 491 in 2021 to 863 in 2025. Forced criminality jumped from 3 in 2024 to 92 in 2025; 67 of them were adult women and 61 were Ukrainian nationals, which points to a few large operations rather than drug dealing.
 3. **Spain vs the EU.** In FRA's 2023 survey, Spain is close to the EU-27 average on harassment (53% vs 54%) and attacks in the past five years (12% vs 13%), but well above it on the sense that violence has increased (75% vs 59%) and that prejudice has grown (66% vs 53%).
 4. **Coverage gap.** Comunitat Valenciana, Andalucía and the Basque Country are priorities in all three runs, for different reasons. Comunitat Valenciana and Andalucía have high exploitation rates (2.05 and 2.35 victims per 100,000 a year, against 1.32 nationally) and the lowest coverage (0.18 and 0.23 NGOs per million). The Basque Country's score comes from hate crimes; it records almost no exploitation (0.32). Cataluña, Canarias and Castilla y León are priorities in two of three runs. Murcia has the highest index (0.565), driven by exploitation, but sits exactly on the coverage median.
 
@@ -121,7 +121,7 @@ Five recommendations for the foundation. Each one names the data point it rests 
 Python 3.10+, standard library only.
 
 ```
-python3 scripts/process.py          # data/raw/ -> data/clean/, runs the 31 checks
+python3 scripts/process.py          # data/raw/ -> data/clean/, runs the 25 checks
 python3 scripts/tableau_extracts.py # data/clean/ -> dashboard/data/ for Tableau
 ```
 

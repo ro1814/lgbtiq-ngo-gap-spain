@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-10
-- Created the repo structure (`data/raw`, `data/clean`, `sql`, `dashboard`, `article`).
+- Created the repo structure (`data/raw`, `data/clean`, `dashboard`, `article`).
 - Downloaded the raw sources listed in `SOURCES.md` into `data/raw/`. No changes made to any file.
 - Hate-crime exports use a selection (offence type "Total general", all regions, motives and classifications) because the portal refuses full-table downloads ("límite de memoria").
 
@@ -31,5 +31,4 @@
 ## 2026-12-14 — Repo ready for GitHub
 - `README.md` is now the full English case study (Ask to Act, findings, limitations, next steps), exported from the case-study doc, plus how to reproduce and the repo structure.
 - Added `article/article_en.md` and `article/article_es.md` (the LinkedIn article drafts) and `docs/img/risk_coverage_2x2.png`.
-- Added `.gitignore` (.DS_Store, Python caches, virtual environments).
 - Added `LICENSE` (MIT, for the code) and a Licence section in the README: CC BY 4.0 for the writing, charts and own data; third-party data stays under its publishers' terms.
