@@ -10,7 +10,7 @@ The question: in which of Spain's autonomous communities do the conditions for e
 | --- | --- |
 | Interactive dashboard | [Tableau Public](https://public.tableau.com/views/case-study-ngo-lgbt/Casestudylgbtspain) |
 | Code and data | This repository |
-| Article for NGOs | [English](article/article_en.md) · [Español](article/article_es.md) (LinkedIn links to come) |
+| Article for NGOs | [English](article/article_en.md) · [Español](article/article_es.md) |
 
 **Tools:** Google Sheets, Python (standard library), Tableau Public. **Data:** Ministry of the Interior hate-crime portal and trafficking report (CITCO), INE population, FRA LGBTIQ Survey III, and my own directory of 27 organisations.
 
